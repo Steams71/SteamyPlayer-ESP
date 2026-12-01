@@ -18,4 +18,4 @@ The full licence texts are in the [licenses](licenses/) folder.
 The firmware is statically linked with the Arduino core for ESP32, which is licensed under the LGPL-2.1. As the LGPL requires:
 
 - **Source code of the library:** the exact version used (3.3.13) is available from https://github.com/espressif/arduino-esp32. Steamy's Retro Lab has not modified it.
-- **Relinking:** on request, Steamy's Retro Lab will provide the SteamyPlayer-ESP firmware in object-code form, so that it can be relinked with a modified version of the library. Write to: steamysretrolab@btinternet.com This offer is valid for at least three years after the last unit of each firmware version was shipped.
+- **Relinking:** on request, Steamy's Retro Lab will provide the SteamyPlayer-ESP firmware in object-code form, so that it can be relinked with a modified version of the library. Write to: steamysretrolab@btinternet.com. This offer is valid for at least three years after the last unit of each firmware version was shipped.
