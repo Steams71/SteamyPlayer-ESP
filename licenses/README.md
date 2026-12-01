@@ -1,10 +1,11 @@
 # Licence texts
 
-Copy each licence file here, unchanged, from the library version used to build the firmware:
-
-| File to add | Where to find it |
+| File | Covers |
 |---|---|
-| `arduino-esp32-LGPL-2.1.txt` | `LICENSE.md` in the Arduino ESP32 core folder (Arduino IDE: `%LOCALAPPDATA%\Arduino15\packages\esp32\hardware\esp32\3.3.13\`) |
-| `esp-idf-Apache-2.0.txt` and `esp-idf-COPYRIGHT.txt` | `LICENSE` and `COPYRIGHT.rst` from ESP-IDF (also in the core's tools folder, or https://github.com/espressif/esp-idf) |
-| `TFT_eSPI-license.txt` | `license.txt` in `Documents\Arduino\libraries\TFT_eSPI\` |
-| `TFT_eWidget-license.txt` | `license.txt` in `Documents\Arduino\libraries\TFT_eWidget\` |
+| `arduino-esp32-LGPL-2.1.txt` | Arduino core for ESP32 3.3.13 – GNU Lesser General Public License v2.1 (standard text) |
+| `esp-idf-Apache-2.0.txt` | ESP-IDF and the Espressif parts of the Arduino core – Apache License 2.0 (standard text). The licences of ESP-IDF's own third-party components (FreeRTOS, newlib and others) are listed in ESP-IDF's COPYRIGHT file: https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/COPYRIGHT.html |
+| `TFT_eSPI-license.txt` | TFT_eSPI 2.5.43 (Bodmer) – FreeBSD licence, with the Adafruit_ILI9341 (MIT) and Adafruit_GFX (BSD) notices. Copied from the library as installed. |
+| `TFT_eWidget-license.txt` | TFT_eWidget 0.0.5 (Bodmer) – 0BSD. Copied from the library as installed. |
+| `Tektur-OFL.txt` | Tektur Medium font – SIL Open Font License 1.1 |
+
+miniz (tinfl) is in the public domain and needs no licence text.

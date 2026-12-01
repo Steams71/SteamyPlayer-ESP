@@ -7,8 +7,8 @@ The SteamyPlayer-ESP firmware is built with the open-source software listed belo
 | Arduino core for ESP32 (Espressif Systems), version 3.3.13 – includes the SD, FS, SPI, Preferences and Update libraries | Core runtime, SD card, settings, firmware update | GNU Lesser General Public License v2.1 (LGPL-2.1) |
 | ESP-IDF (Espressif Systems) and the components it includes (FreeRTOS, newlib and others) | Operating system and hardware drivers | Apache License 2.0; components under their own licences (MIT, BSD and others) as listed in ESP-IDF's COPYRIGHT file |
 | miniz / tinfl (Rich Geldreich) | Unpacking compressed UEF, CSW and TZX data | Public domain |
-| TFT_eSPI (Bodmer) | Display driver and graphics | FreeBSD (BSD 2-Clause) licence; includes code from Adafruit_ILI9341 (MIT) and Adafruit_GFX (BSD) |
-| TFT_eWidget (Bodmer) | Signal meter | 0BSD |
+| TFT_eSPI 2.5.43 (Bodmer) | Display driver and graphics | FreeBSD (BSD 2-Clause) licence; includes code from Adafruit_ILI9341 (MIT) and Adafruit_GFX (BSD) |
+| TFT_eWidget 0.0.5 (Bodmer) | Signal meter | 0BSD |
 | Tektur Medium font (The Tektur Project Authors, https://github.com/hyvyys/Tektur) | Headings on screen (converted to a bitmap font) | SIL Open Font License 1.1 – licence text included: [licenses/Tektur-OFL.txt](licenses/Tektur-OFL.txt) |
 
 The full licence texts are in the [licenses](licenses/) folder.
