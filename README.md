@@ -11,6 +11,7 @@ The Virtual DataDeck for real 8 bit Retro systems
   - [File list](#file-list)
   - [Options menu](#options-menu)
   - [Tools menu](#tools-menu)
+- [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier)
 - [Convert File Type](#convert-file-type)
 
 ---
@@ -104,10 +105,70 @@ The Virtual DataDeck for real 8 bit Retro systems
 | Dump Tape Info to SD | Reads any tape file and writes a text report of its blocks to the **/File_dump** folder. |
 | Tape Monitor | Turns the tape monitor speaker ON or OFF for loading and saving. |
 | Menu Sounds | Turns the menu beeps ON or OFF. |
+| Line Out Audio | Also plays the Jukebox and screensaver music from the **EAR** socket, to use an amplifier. Needs a filter lead: see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier). The first time, it asks you to confirm. |
 | Brightness | Screen brightness, 10% to 100%. |
 | Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, AY Folder, My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
 | Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card. |
+
+---
+
+## Connecting the SteamyPlayer to an Amplifier
+
+With **Tools › Line Out Audio** switched on, the Jukebox and the screensaver music also play from the **EAR** socket, so you can enjoy your chiptunes through a hi-fi, powered speakers or an amplifier. The sound is mono, so it plays from both speakers.
+
+> ⚠️ **Always use a Line Out filter lead (a low-pass filter lead) to connect an amplifier.**
+> The EAR socket is made for computers. The music leaves it as a very fast on-off signal, switching 125,000 times a second (125 kHz). That's far too high to hear, but it's strong. Computers ignore it; an amplifier may not. Fed straight into an amp it can overload the input, make the amp unstable or overheat the tweeters. A filter lead removes the 125 kHz signal and lets the music through untouched.
+> The first time you switch Line Out Audio on, the player shows this warning and asks you to confirm.
+
+### Switching it on
+
+1. Go to **Options › Tools › Line Out Audio** and press the dial.
+2. The first time, read the warning and press the dial to confirm (**STOP** cancels). It then shows **ON**. Press the dial again to switch it **OFF**.
+3. Plug the filter lead into **EAR** on the SteamyPlayer and into an **AUX**, **LINE**, **CD** or **TAPE** input on the amplifier. Don't use a **PHONO** (turntable) or **MIC** input; those are far too sensitive.
+4. Turn the amplifier's volume down, start a tune in the Jukebox (**LINE OUT** shows in green under the play mode), then turn it up.
+
+Good to know:
+- The SteamyPlayer's speaker keeps playing. Turn it down with its volume wheel if you only want the amplifier.
+- Line Out only affects the Jukebox and screensaver music. Tapes play exactly as before, at their normal level.
+- The level is about the same as a CD player (roughly 0.5 to 1 V on loud passages).
+
+### Building a Line Out filter lead
+
+**Parts**
+- A mono jack plug to fit the SteamyPlayer's EAR socket (the same plug as your tape lead).
+- For the amplifier: a 3.5 mm **stereo** jack plug (AUX inputs), or two **phono (RCA)** plugs.
+- One **1 kΩ** resistor, ¼ W (colour bands brown, black, red).
+- One **10 nF** capacitor, ceramic or film, 50 V or more (often marked **103**).
+- Screened audio cable, and some heat-shrink sleeving.
+
+**Circuit**
+
+```
+EAR plug TIP ────[ 1 kΩ ]────┬───────────► amp LEFT   (stereo plug tip, or left phono pin)
+                             ├───────────► amp RIGHT  (stereo plug ring, or right phono pin)
+                           ═════ 10 nF
+                             │
+EAR plug SLEEVE ─────────────┴───────────► amp GROUND (stereo plug sleeve, or both phono shells)
+```
+
+**Building it**
+1. Fit the resistor and capacitor at the SteamyPlayer end, inside the plug shell if there's room, or just behind it under heat-shrink.
+2. Solder one leg of the resistor to the **tip** of the EAR plug.
+3. Join the other leg of the resistor to one leg of the capacitor. This point is the filtered output.
+4. Solder the other leg of the capacitor to the **sleeve** (ground) of the EAR plug.
+5. Wire the filtered output to the cable's inner core(s), and the EAR plug sleeve to the cable's screen.
+6. At the amplifier end, connect the core to **both** left and right (stereo plug tip and ring, or both phono pins), and the screen to ground (stereo plug sleeve, or both phono shells).
+7. Insulate everything with heat-shrink so nothing can touch.
+
+**Checking it with a meter before use**
+- EAR plug tip to the amp plug's left and right: about 1 kΩ.
+- EAR plug tip to EAR plug sleeve: open circuit (no reading). If you get a low reading, the capacitor is shorted or wired wrongly.
+- Amp plug left/right to ground: no short.
+
+**How it works**
+
+The 1 kΩ resistor and 10 nF capacitor make a low-pass filter that starts to cut at about 16 kHz. Everything you can hear passes; the 125 kHz signal is cut to about an eighth (−18 dB). The resistor costs less than 1 dB of level into a normal amplifier input. For extra protection you can build two stages one after the other (1 kΩ + 10 nF, then another 1 kΩ + 10 nF). That cuts 125 kHz much further, with only a gentle roll-off of the very top treble.
 
 ---
 
