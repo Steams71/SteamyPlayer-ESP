@@ -136,7 +136,7 @@ Good to know:
 ### Building a Line Out filter lead
 
 **Parts**
-- A mono jack plug to fit the SteamyPlayer's EAR socket (the same plug as your tape lead).
+- A **3.5 mm mono** jack plug for the SteamyPlayer's EAR socket. (EAR and MIC are 3.5 mm; REMOTE is 2.5 mm.)
 - For the amplifier: a 3.5 mm **stereo** jack plug (AUX inputs), or two **phono (RCA)** plugs.
 - One **1 kΩ** resistor, ¼ W (colour bands brown, black, red).
 - One **10 nF** capacitor, ceramic or film, 50 V or more (often marked **103**).
