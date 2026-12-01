@@ -9,6 +9,7 @@ The SteamyPlayer-ESP firmware is built with the open-source software listed belo
 | miniz / tinfl (Rich Geldreich) | Unpacking compressed UEF, CSW and TZX data | Public domain |
 | TFT_eSPI (Bodmer) | Display driver and graphics | FreeBSD (BSD 2-Clause) licence; includes code from Adafruit_ILI9341 (MIT) and Adafruit_GFX (BSD) |
 | TFT_eWidget (Bodmer) | Signal meter | 0BSD |
+| Tektur Medium font (The Tektur Project Authors, https://github.com/hyvyys/Tektur) | Headings on screen (converted to a bitmap font) | SIL Open Font License 1.1 – licence text included: [licenses/Tektur-OFL.txt](licenses/Tektur-OFL.txt) |
 
 The full licence texts are in the [licenses](licenses/) folder.
 
