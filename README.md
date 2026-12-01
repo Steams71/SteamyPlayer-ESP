@@ -92,7 +92,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 | Profile | Chooses the computer system. |
 | Tools › | Opens the Tools menu (below). |
 | Help › | On-screen help: Playing a File, Saving from the Computer, Navigating Menus, Updating Firmware. |
-| Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, AY Folder, My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. |
+| AY Player › | Music player for .AY, .YM and .PSG files in the **/AY** folder and its sub-folders. Play modes: In Order, Repeat or Shuffle. Shows an equaliser or an oscilloscope. Hold RECORD for 2 s to make a tune or folder the screensaver music. |
 | Sort | FAT (Raw), Alpha, Numeric or Type. |
 | Theme | Default, Spectrum, Oric, BBC Micro, Amstrad, or Custom (choose your own background, text, line and header colours). |
 | About | Firmware version, hardware (CPU, flash and memory) and memory in use. |
@@ -105,7 +105,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 | Tape Monitor | Turns the tape monitor speaker ON or OFF for loading and saving. |
 | Menu Sounds | Turns the menu beeps ON or OFF. |
 | Brightness | Screen brightness, 10% to 100%. |
-| AY Player | Music player for .AY, .YM and .PSG files in the **/AY** folder and its sub-folders. Play modes: In Order, Repeat or Shuffle. Shows an equaliser or an oscilloscope. Hold RECORD for 2 s to make a tune or folder the screensaver music. |
+| Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, AY Folder, My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
 | Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card. |
 
