@@ -16,6 +16,7 @@ The Virtual DataDeck for real 8 bit Retro systems
   - [File list](#file-list)
   - [Options menu](#options-menu)
   - [Tools menu](#tools-menu)
+  - [File manager](#file-manager)
 - [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier)
 - [Convert File Type](#convert-file-type)
 
@@ -386,8 +387,8 @@ A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songle
 ### Tools menu
 | Item | What it does |
 |---|---|
-| File Manager › | **Delete File**, **Rename File**, **Copy File**, **Move File**, **Create Folder** and **Convert File Type**. |
-| Dump Tape Info to SD | Reads any tape file and writes a text report of its blocks to the **/File_dump** folder. |
+| File Manager › | **Delete File**, **Rename File**, **Copy File**, **Move File**, **Create Folder** and **Convert File Type**: see [File manager](#file-manager). |
+| Dump Tape Info to SD | Reads a tape file and saves a text (.TXT) file about it in the **/File_dump** folder: a summary (size, system, number of blocks, length), a list of all its blocks, and a complete hex dump of the file. You can read it on the player in the text viewer, or on a computer. Choose several files in a row; STOP finishes. (Not for .WAV files.) |
 | Tape Monitor | Turns the tape monitor speaker ON or OFF for loading and saving. |
 | Menu Sounds | Turns the menu beeps ON or OFF. |
 | Line Out Audio | Also plays the Jukebox and screensaver music from the **EAR** socket, to use an amplifier. Needs a filter lead: see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier). The first time, it asks you to confirm. |
@@ -395,6 +396,49 @@ A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songle
 | Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
 | Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card. |
+
+### File manager
+**Tools › File Manager** lets you look after the files on the card from the player itself, without taking the card out.
+
+> ⚠️ **Deleting, renaming and moving can't be undone.** There's no recycle bin on the player: a deleted file is gone for good, and a renamed or moved file is only where you put it. Keep a copy of anything important on your computer.
+
+**Good to know before you start**
+- **Delete, Rename, Copy and Move work on files only, not folders.** To rename or delete a folder, use a computer.
+- **Names can be up to 22 characters.**
+- **Renaming keeps the file type.** The extension (.TAP, .TZX…) stays as it is and can't be changed by renaming. To change a file's type, use **Convert File Type**.
+- **Copying and moving never overwrite.** If the destination folder already has a file with that name, the new one is saved with **_COPY** added (then _COPY2, _COPY3…).
+
+**Finding the file**
+Each function opens a file browser that works like the normal one:
+
+| Control | What it does |
+|---|---|
+| **Turn the encoder** | Moves through the list. |
+| **Press the encoder** | Opens a folder. |
+| **SD ROOT** / **OPTIONS** | Page down / up. |
+| **REWIND** | Up a folder. |
+| **STOP** | Back to the File Manager menu. |
+| **Hold SAVE for 2 s** | Chooses the highlighted file (the action itself is below). |
+
+| Item | What it does and how to use it |
+|---|---|
+| **Delete File** | Deletes a file. Browse to it and **hold SAVE for 2 s**. A confirm screen shows the file's name: press **SAVE** again to delete it, or **STOP** / **REWIND** to keep it. |
+| **Rename File** | Gives a file a new name. Browse to it and **hold SAVE for 2 s**. The keyboard opens with the current name (without its extension) ready to edit. **Hold the encoder** to save. If another file already has that name, the player says so and nothing changes. |
+| **Copy File** | Puts a copy of a file in another folder. Browse to the file and **hold SAVE for 2 s** (*FILE SELECTED!*). Then open the folder you want the copy in and **hold SAVE for 2 s** again to paste. A progress bar shows while it copies. |
+| **Move File** | Moves a file to another folder. The same as Copy, but the file is taken out of its old folder. Moving within the card is usually instant. |
+| **Create Folder** | Makes a new folder. The keyboard opens straight away: type the name and **hold the encoder** to create it. It's made in the folder you were last in in the file browser. |
+| **Convert File Type** | Converts a tape file into another type, such as .TAP to .TZX or a .WAV recording to a proper tape file. See [Convert File Type](#convert-file-type). |
+
+**The on-screen keyboard** (Rename and Create Folder)
+
+| Control | What it does |
+|---|---|
+| **Turn the encoder** | Moves around the keys. |
+| **Press the encoder** | Types the highlighted key. |
+| **Hold the encoder** | Saves the name. |
+| **STOP** | Deletes the last character. |
+| **SD ROOT** | Switches between capitals **[ ABC ]**, small letters **[ abc ]** and numbers and symbols **[ 123 ]**. |
+| **REWIND** | Goes back without saving. |
 
 ---
 
