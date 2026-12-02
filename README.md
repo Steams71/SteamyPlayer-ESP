@@ -239,7 +239,7 @@ Each system offers two kinds of file. For a Spectrum, that's **.TAP** and **.TZX
 **Choose a raw type for anything the decoder can't read**, such as a turbo loader or a copy-protected tape. If you pick a decoded type and the player can't decode the recording, it tells you (*Can't decode - try Raw .WAV / .CSW*) and moves to .WAV, so the recording isn't lost. Of the two raw types, **.CSW** is much smaller and just as exact.
 
 ### Recording level
-The recording level is set for each system, so normally you never need to change it. If a computer's save doesn't come out right, turn the encoder on the save screen (before or while recording) to adjust the **threshold** shown on the scope. It's reset to the system's level next time.
+The recording level is set for each system, so normally you never need to change it. If a computer's save doesn't come out right, turn the encoder on the save screen (before or while recording) to adjust the **threshold** shown on the scope. It goes back to the system's level when you load a file or change the system.
 
 ---
 
