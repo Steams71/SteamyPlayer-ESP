@@ -7,6 +7,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 - [In the box and what you need](#in-the-box-and-what-you-need)
 - [Getting started](#getting-started)
 - [Playing a file](#playing-a-file)
+- [Saving a file](#saving-a-file)
 - [Features](#features)
   - [Systems supported](#systems-supported)
   - [Playing a tape](#playing-a-tape)
@@ -59,7 +60,7 @@ The SteamyPlayer takes the place of a cassette recorder, so it connects the same
 | **MIC** | 3.5 mm | The computer's **MIC** (cassette out / save) | Saving: the computer's SAVE goes into the player. |
 | **REMOTE** | 2.5 mm | The computer's motor (remote) plug, if it has one | Lets the computer start and pause the tape by itself. |
 
-**EAR is all you need to load.** For a ZX Spectrum, plug the included 3.5 mm lead into **EAR** on the player and **EAR** on the Spectrum. (You only need MIC as well when you want to save from the computer; see [Saving from the computer](#saving-from-the-computer).)
+**EAR is all you need to load.** For a ZX Spectrum, plug the included 3.5 mm lead into **EAR** on the player and **EAR** on the Spectrum. (You only need MIC as well when you want to save from the computer; see [Saving a file](#saving-a-file).)
 
 **REMOTE (if your computer has it).** Computers with a motor relay, such as the BBC Micro, Acorn Electron, Amstrad CPC, MSX, Oric, Dragon and TRS-80 CoCo, switch the cassette motor on and off as they load. Their cassette lead has a small extra 2.5 mm plug for it: put it in **REMOTE**. When a tape is loaded in the player, the computer then starts it playing when it's ready to load and pauses it when it stops, just like a real deck. The ZX Spectrum, ZX80 / ZX81 and Mattel Aquarius have no motor control, so there's nothing to connect; you start the tape yourself. With nothing in REMOTE, the player plays and pauses only from its own controls.
 
@@ -178,6 +179,70 @@ With **Tools › Tape Monitor** switched **ON**, the player's speaker plays the 
 
 ---
 
+## Saving a file
+
+The SteamyPlayer records the programs your computer saves and turns them into tape files on the card, like recording onto a blank cassette.
+
+### Setting up the leads
+For saving, the signal goes the other way: **from the computer's MIC (cassette out / save) socket into the player's MIC socket**.
+
+| Computer | Lead |
+|---|---|
+| **ZX Spectrum, ZX81 and other computers with 3.5 mm sockets** | The included 3.5 mm lead, from the computer's **MIC** to the player's **MIC**. |
+| **Computers with a DIN cassette socket** | The computer's cassette lead: plug its **MIC** plug into the player's **MIC**. Leave EAR and REMOTE in as well if you like; they don't affect saving. |
+
+> 💡 **Spectrum tip:** the Spectrum sends its save signal out of **both** its MIC and EAR sockets at the same time. So you can leave the lead in the Spectrum's **EAR** socket and just move the other end from **EAR** to **MIC** on the player. No need to reach round the back of the Spectrum between loading and saving.
+
+### Before you save: check the system
+The player reads the recording with the decoder for the **selected system** (the profile), so make sure it matches your computer before you start: see [Choose the system](#5-choose-the-system-the-profile). The save screen shows the selected system at the bottom.
+
+### Saving, step by step
+1. **In the file browser, press SAVE.** The save screen opens: an oscilloscope window for the incoming signal, a reminder of which sockets to use for this system, and **Press ENCODER to Start**.
+2. **Press the encoder to start recording.** A red dot blinks, and the pulse count on the scope climbs as the signal comes in.
+3. **Start the save on the computer.** On a Spectrum, type **SAVE "name"** and press ENTER. When it says *Start tape, then press any key*, press a key. You'll see the signal on the player's scope while it saves. (With the [tape monitor](#hearing-the-tape) on, you'll hear it too.)
+4. **When the computer has finished** (the Spectrum shows **0 OK**), **press the encoder to stop recording.**
+5. The player reads the recording (**Reading tape name…**) and opens the **SAVE AS** screen.
+
+Press **STOP** at any point while recording to abort; nothing is saved. If nothing was received at all, the player says *Nothing to save - no tape signal* (check the lead is in **MIC** on both ends).
+
+### What the player does with the recording
+While recording, the player stores every pulse the computer sends, timed exactly. When you stop, it reads them the same way the computer itself would when loading:
+- It measures each pulse and turns them into bits, then bytes, using the selected system's tape format.
+- It finds the **header** block, where the computer stores the program's **name**, and checks each block against the checksum the computer saved with it.
+- It builds the file from those bytes and names it after the program.
+
+If the recording has no name, the player asks you to type one on the on-screen keyboard. For a raw type it suggests RAW_001, RAW_002 and so on. A ZX80 never saves a name, so it always asks. On a Spectrum, the decoded types need the header block with the name in it. A recording without one (a headerless or turbo-loading file) can still be saved as a raw type.
+
+### The SAVE AS screen
+The SAVE AS screen shows the program name it found (**FILE:**), the system and how many pulses were recorded (**SYS:**), and the file type, with a line saying what that type is. All the types for this system are in a row along the bottom.
+
+| Control | What it does |
+|---|---|
+| **Turn the encoder** | Chooses the file type. |
+| **Press the encoder** | Saves in that type. |
+| **STOP** or **REWIND** | Discards the recording without saving. |
+
+The file is saved in the **/Saves** folder, which then opens in the file browser. If a file with that name is already there, the player asks you to choose **OVERWRITE** or **NEW NAME**.
+
+### Decoded or raw: which type to choose
+Each system offers two kinds of file. For a Spectrum, that's **.TAP** and **.TZX** (decoded) or **.WAV** and **.CSW** (raw).
+
+| | Decoded (.TAP, .TZX, .CDT, .UEF, .CAS…) | Raw (.WAV, .CSW) |
+|---|---|---|
+| **What's in it** | The program's actual bytes, a **byte-for-byte replica** of what the computer saved. | A recording of the sound itself: every pulse, exactly as it came in. |
+| **Size** (a typical 48K Spectrum game) | About **50 KB** | About **1 MB** as .CSW, about **13 MB** as .WAV |
+| **Works with** | Standard loaders that the player's decoder understands. | Anything, including turbo and custom loaders. |
+| **Use it in** | Emulators, other tape players, and the SteamyPlayer. | The SteamyPlayer and most emulators and tape tools. |
+
+**Choose a decoded type whenever you can.** It stores only the program, not the sound around it, so it's far smaller, it's exact, and it's the format emulators and archives use. It can also be converted to other types later without any loss (see [Convert File Type](#convert-file-type)).
+
+**Choose a raw type for anything the decoder can't read**, such as a turbo loader or a copy-protected tape. If you pick a decoded type and the player can't decode the recording, it tells you (*Can't decode - try Raw .WAV / .CSW*) and moves to .WAV, so the recording isn't lost. Of the two raw types, **.CSW** is much smaller and just as exact.
+
+### Recording level
+The recording level is set for each system, so normally you never need to change it. If a computer's save doesn't come out right, turn the encoder on the save screen (before or while recording) to adjust the **threshold** shown on the scope. It's reset to the system's level next time.
+
+---
+
 ## Features
 
 ### At a glance
@@ -231,11 +296,7 @@ With **Tools › Tape Monitor** switched **ON**, the player's speaker plays the 
 See [Playing a file](#playing-a-file): the player screens, rewind and fast forward, phase, volume and the tape monitor.
 
 ### Saving from the computer
-- Start recording on the player, then type SAVE on the computer.
-- When the save is finished, the **SAVE AS** screen shows the program name it found, and lets you choose any of the system's file types.
-- If no name is found, you type one on the on-screen keyboard.
-- If the file already exists, you choose between Overwrite and New Name.
-- Files go to the **/Saves** folder.
+See [Saving a file](#saving-a-file): setting up the leads, recording, the SAVE AS screen and choosing a file type.
 
 ### Jukebox
 
