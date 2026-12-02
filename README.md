@@ -49,7 +49,22 @@ This walks you from an empty microSD card to a ZX Spectrum tape loaded in the pl
 
 The player makes its own folders when it needs them, such as **/Saves** for programs you save from your computer.
 
-### 2. Insert the card and switch on
+### 2. Connect the player to your computer
+The SteamyPlayer takes the place of a cassette recorder, so it connects the same way, socket for socket:
+
+| Socket on the player | Plug | Connects to | Used for |
+|---|---|---|---|
+| **EAR** | 3.5 mm | The computer's **EAR** (cassette in / load) | Loading: the tape plays from here into the computer. |
+| **MIC** | 3.5 mm | The computer's **MIC** (cassette out / save) | Saving: the computer's SAVE goes into the player. |
+| **REMOTE** | 2.5 mm | The computer's motor (remote) plug, if it has one | Lets the computer start and pause the tape by itself. |
+
+**EAR is all you need to load.** For a ZX Spectrum, plug the included 3.5 mm lead into **EAR** on the player and **EAR** on the Spectrum. (You only need MIC as well when you want to save from the computer; see [Saving from the computer](#saving-from-the-computer).)
+
+**REMOTE (if your computer has it).** Computers with a motor relay, such as the BBC Micro, Acorn Electron, Amstrad CPC, MSX, Dragon and TRS-80 CoCo, switch the cassette motor on and off as they load. Their cassette lead has a small extra 2.5 mm plug for it: put it in **REMOTE**. When a tape is loaded in the player, the computer then starts it playing when it's ready to load and pauses it when it stops, just like a real deck. The ZX Spectrum and ZX81 have no motor control, so there's nothing to connect; you start the tape yourself. With nothing in REMOTE, the player plays and pauses only from its own controls.
+
+> Computers with a DIN cassette socket (such as the BBC Micro, Electron, Amstrad CPC, MSX, Oric, Dragon and CoCo) need their own cassette lead, ending in separate plugs usually marked EAR, MIC and REMOTE. Plug each into the socket with the same name on the player.
+
+### 3. Insert the card and switch on
 1. Push the microSD card into the player's card slot.
 2. Plug the USB-C lead into the player and the other end into a USB port or USB charger.
 3. The start-up screen shows **Please Wait…**, with the system the player is set to underneath, for example **Active: ZX Spectrum**.
@@ -59,7 +74,7 @@ The player makes its own folders when it needs them, such as **/Saves** for prog
 >
 > Swapped the card while the player was on? In the file browser, hold **SD ROOT** for about 1.5 seconds to read the card again.
 
-### 3. Find your file
+### 4. Find your file
 In the file browser:
 
 | Control | What it does |
@@ -74,7 +89,7 @@ In the file browser:
 
 Turn the encoder to your **Spectrum** folder and press it to open it.
 
-### 4. Choose the system (the profile)
+### 5. Choose the system (the profile)
 The **profile** tells the player which computer it's talking to: how loud to play, how to read the tape and which file types it can save. It must match your computer.
 
 **Most of the time the player does this for you.** When you load a tape file made for one computer, such as a Spectrum .TAP, .TZX, .Z80, .SNA or .SZX, the player recognises it and switches to that system. The system's name and badge show with **ACTIVE** for a moment. The table in [How the player recognises each file type](#how-the-player-recognises-each-file-type) lists them all.
@@ -90,7 +105,7 @@ To choose the system yourself:
 
 While you're choosing, **STOP** or **REWIND** cancels and keeps the system you had. The player remembers your choice when it's switched off.
 
-### 5. Load the file
+### 6. Load the file
 1. Turn the encoder to your tape file and press it.
 2. The screen shows **Loading to PSRAM…** while the file is read into the player's memory.
 3. If the file belongs to a different system, the player switches to it and shows **ACTIVE** for a moment.
@@ -98,7 +113,7 @@ While you're choosing, **STOP** or **REWIND** cancels and keeps the system you h
 
 If the screen shows **INVALID FORMAT**, the file isn't a type the player knows or it's damaged.
 
-Your tape is loaded. Connect the player to your computer, start loading on the computer, and press the encoder to play: see [Playing a tape](#playing-a-tape).
+Your tape is loaded. Start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER; on a Spectrum 128, choose **Tape Loader**), then press the encoder to play. If your computer uses REMOTE, it starts the tape itself. See [Playing a tape](#playing-a-tape) for the controls while it plays.
 
 ---
 
