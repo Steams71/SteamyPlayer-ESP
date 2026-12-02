@@ -5,6 +5,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 
 ## Contents
 - [In the box and what you need](#in-the-box-and-what-you-need)
+- [Getting started](#getting-started)
 - [Features](#features)
   - [Systems supported](#systems-supported)
   - [Playing a tape](#playing-a-tape)
@@ -34,6 +35,70 @@ The Virtual DataDeck for real 8 bit Retro systems
   - **Brand:** buy a known brand from a reputable seller. Cheap unbranded cards are a common cause of files that won't load or cards that stop working.
 - **A USB port or USB charger** to power the player through the included lead. Any computer USB port or phone charger will do: the player uses less than 300 mA.
 - **A different cassette lead, if your computer needs one.** The included lead fits 3.5 mm sockets. A computer with another kind of cassette socket (a DIN socket, for example) needs its own lead.
+
+---
+
+## Getting started
+
+This walks you from an empty microSD card to a ZX Spectrum tape loaded in the player, ready to play. Other computers work the same way; only the system you choose is different.
+
+### 1. Put your tape files on the microSD card
+1. On your PC or Mac, check the card is formatted **FAT32** (see [What you need](#what-you-need)).
+2. Copy your tape files onto the card. You can use any folders you like, for example a folder called **Spectrum** with your .TAP and .TZX files in it. Folders inside folders are fine.
+3. Eject the card safely from your computer.
+
+The player makes its own folders when it needs them, such as **/Saves** for programs you save from your computer.
+
+### 2. Insert the card and switch on
+1. Push the microSD card into the player's card slot.
+2. Plug the USB-C lead into the player and the other end into a USB port or USB charger.
+3. The start-up screen shows **Please Wait…**, with the system the player is set to underneath, for example **Active: ZX Spectrum**.
+4. After a few seconds the **file browser** opens, showing the files and folders on the card. The folder you're in is shown at the top.
+
+> If there's no card in the player, the screen shows **INSERT SD CARD**. Just push the card in; the player carries on by itself.
+>
+> Swapped the card while the player was on? In the file browser, hold **SD ROOT** for about 1.5 seconds to read the card again.
+
+### 3. Find your file
+In the file browser:
+
+| Control | What it does |
+|---|---|
+| **Turn the encoder** | Moves up and down the list. |
+| **Press the encoder** | Opens a folder, or loads the file. |
+| **REWIND** | Goes back up a folder. |
+| **SD ROOT** | Pages down the list. |
+| **STOP** | Pages up the list. |
+| **Hold STOP for 2 s** | Search: type the start of a file name on the on-screen keyboard. |
+| **OPTIONS** | Opens the Options menu. |
+
+Turn the encoder to your **Spectrum** folder and press it to open it.
+
+### 4. Choose the system (the profile)
+The **profile** tells the player which computer it's talking to: how loud to play, how to read the tape and which file types it can save. It must match your computer.
+
+**Most of the time the player does this for you.** When you load a tape file made for one computer, such as a Spectrum .TAP, .TZX, .Z80, .SNA or .SZX, the player recognises it and switches to that system. The system's name and badge show with **ACTIVE** for a moment. The table in [How the player recognises each file type](#how-the-player-recognises-each-file-type) lists them all.
+
+**Raw recordings never switch.** A **.WAV** or **.CSW** is just a recording of the sound, so it could come from any computer. It plays with whichever system is selected, so choose the right one yourself **before** loading it. (A ZX81 .TZX is the other exception: select ZX80 / ZX81 first.)
+
+To choose the system yourself:
+1. In the file browser, press **OPTIONS**. The Options menu opens with **Profile** at the top, showing the system in use.
+2. With **Profile** highlighted, press the encoder.
+3. Turn the encoder until it shows **ZX Spectrum**.
+4. Press the encoder to confirm. The system's name and badge show with **ACTIVE**, and the player sets that system's volume and recording level.
+5. Press **STOP** (or **REWIND**) to go back to the file browser.
+
+While you're choosing, **STOP** or **REWIND** cancels and keeps the system you had. The player remembers your choice when it's switched off.
+
+### 5. Load the file
+1. Turn the encoder to your tape file and press it.
+2. The screen shows **Loading to PSRAM…** while the file is read into the player's memory.
+3. If the file belongs to a different system, the player switches to it and shows **ACTIVE** for a moment.
+4. The **player screen** opens with the tape loaded, paused and ready to play.
+
+If the screen shows **INVALID FORMAT**, the file isn't a type the player knows or it's damaged.
+
+Your tape is loaded. Connect the player to your computer, start loading on the computer, and press the encoder to play: see [Playing a tape](#playing-a-tape).
 
 ---
 
