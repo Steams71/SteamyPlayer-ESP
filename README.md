@@ -186,7 +186,7 @@ Emulators can save a **snapshot**: a copy of the Spectrum's whole memory and pro
 |---|---|---|
 | **.Z80** (versions 1, 2 and 3, compressed or not) | ✓ | ✓ |
 | **.SZX** | ✓ | ✓ |
-| **.SNA** | ✓ | not yet |
+| **.SNA** | ✓ | – (48K only) |
 
 **How it works**
 A snapshot isn't a tape; it's a memory dump, so the Spectrum can't load it as it is. When you load one, the player builds a tape for it on the fly:
@@ -199,12 +199,12 @@ When the memory has loaded, the boot code puts everything back as it was: all th
 **Loading a snapshot**
 1. Select the .Z80, .SZX or .SNA file in the file browser, as for any tape. The player builds the tape (it takes a moment) and switches to the ZX Spectrum if needed.
 2. On the Spectrum:
-   - **48K snapshot:** type **LOAD ""** and press ENTER. On a 128K Spectrum, choose **48 BASIC** from the start-up menu first, then type **LOAD ""** (a 48K snapshot won't start from Tape Loader).
+   - **48K snapshot:** type **LOAD ""** and press ENTER. On a 128K Spectrum, choose **48 BASIC** from the start-up menu first, then type **LOAD ""**. Always load a 48K snapshot in 48K mode: many 48K games crash in 128K mode because of its memory paging.
    - **128K snapshot:** on a 128K Spectrum, choose **Tape Loader**.
 3. Press the encoder to play. The block list screen shows the parts as they load: *Z80 Loader*, *Loader Data*, *Boot Header*, *Boot Payload*, then *Memory Dump* (48K) or *RAM Bank 0–7* (128K).
 
 **48K and 128K**
-- **A 48K snapshot** is one block of memory (about 48 KB). It loads on any 48K or 128K Spectrum, and takes around 3 to 4 minutes.
+- **A 48K snapshot** is one block of memory (about 48 KB). It loads on any 48K or 128K Spectrum (in 48K mode), and takes around 3 to 4 minutes.
 - **A 128K snapshot** holds all eight 16 KB memory banks, about 128 KB, so it takes roughly three times as long. It needs a 128K Spectrum. The time left is always shown on screen.
 
 The player reads what kind each snapshot is from the file itself, so there's nothing to set.
