@@ -132,12 +132,14 @@ Press **SD ROOT** to step through the four screens. Every screen has the same fo
 
 | Screen | What it shows |
 |---|---|
-| **1. Signal meter** | A needle meter showing the strength of the signal going to the computer, with the file name and the play / pause symbol. |
+| **1. VU meter** | A needle meter (marked SIGNAL) that follows the tape signal going to the computer, with the file name and the play / pause symbol. The needle swings with the length of the pulses being sent: steady and high on a lead-in tone, flickering through the data, and down to zero in the gaps between blocks. You can watch the shape of the tape as it loads. |
 | **2. Oscilloscope** | The tape signal drawn live as it plays, like a real oscilloscope, with its frequency (Hz) and its level in volts. |
 | **3. Block list and live hex dump** | The blocks on the tape (header, data and so on) with the one playing highlighted, and the bytes being sent, shown in hex as they go. |
 | **4. Digital dashboard** | A 4-digit tape counter, the time remaining as a large clock, the output volume as a bar, and a progress bar. The footer shows the block number here (Block 3/12). |
 
-**WAV files have their own screen**, made for recordings: a VU meter, the **GAIN** (how much the recording is boosted) and the **VOL** (output volume) as bars, whether it's playing or paused, the phase, the time, the file size and a progress bar.
+**WAV files have their own screen**, made for recordings: a VU meter (marked WAV), the **GAIN** (how much the recording is boosted) and the **VOL** (output volume) as bars, whether it's playing or paused, the phase, the time, the file size and a progress bar.
+
+The WAV VU meter works differently from the one for tape files. A WAV is a sound recording, not a list of pulses, so the needle simply moves while the recording plays and drops to zero when it's paused. It shows the recording is playing; it doesn't follow its blocks or measure its level. To judge the level, use the **GAIN** and **VOL** bars.
 
 ### Controls while a tape is loaded
 | Control | What it does |
