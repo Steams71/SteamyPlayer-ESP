@@ -9,6 +9,7 @@ The Virtual DataDeck for real 8 bit Retro systems
   - [Systems supported](#systems-supported)
   - [Playing a tape](#playing-a-tape)
   - [Saving from the computer](#saving-from-the-computer)
+  - [Jukebox](#jukebox)
   - [File list](#file-list)
   - [Options menu](#options-menu)
   - [Tools menu](#tools-menu)
@@ -42,7 +43,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 - Plays tape files from an SD card into the cassette port of 8-bit computers, in real time and with exact timing.
 - Records programs saved from the computer and turns them back into tape files, as decoded files (.TAP, .TZX, .CDT, .UEF, .CAS…) or as exact raw recordings (.WAV, .CSW).
 - Converts tape files from one type to another on the player.
-- Built-in AY music player (.AY, .YM, .PSG) with an equaliser and an oscilloscope.
+- Built-in **Jukebox** for chiptunes: AY music (.AY, .YM, .PSG) and Commodore 64 SID music (.SID, PSID and RSID), with an equaliser and an oscilloscope, folder albums, playlists (coming soon), and Line Out to an amplifier.
 - Tape monitor speaker, so you hear the tape while it loads or saves.
 - Screensavers with music.
 - Colour screen with themes and adjustable brightness.
@@ -101,6 +102,38 @@ The Virtual DataDeck for real 8 bit Retro systems
 - If the file already exists, you choose between Overwrite and New Name.
 - Files go to the **/Saves** folder.
 
+### Jukebox
+
+**Options › Jukebox** is a music player for 8-bit chiptunes. It plays:
+- **AY music** (.AY, .YM, .PSG): the sound chip of the ZX Spectrum 128, Amstrad CPC, MSX and Atari ST.
+- **Commodore 64 SID music** (.SID): both kinds of file, **PSID** and **RSID**, including tunes with speech and samples (like *Ghostbusters*). The player runs the tune's own C64 code and plays it through its own model of the SID chip, as a 6581 or 8580 with PAL or NTSC timing, whichever the file asks for.
+
+**Where the music goes**
+- Put your tunes in the **/Chiptunes** folder on the SD card: AY tunes in **/Chiptunes/AY**, SID tunes in **/Chiptunes/SID**. You can make folders inside those, as many levels deep as you like. The folders are made the first time you open the Jukebox.
+- Each folder plays like an album: next, previous and shuffle stay inside the folder the tune came from.
+- **Playlists** (coming soon): build your own lists on the player, mixing AY and SID tunes. They'll be kept in **/Chiptunes/Playlists**.
+
+**File list**
+- **Turn** the encoder to choose; **press** to open a folder or play a tune.
+- **SD ROOT** / **OPTIONS**: page down / up. **REWIND**: up one folder. **STOP**: back to Options.
+
+**Player**
+- **Press** the encoder: play / pause.
+- **Turn**: next / previous tune. A quick spin skips several and plays where it stops. A file with several tunes in it (common for .SID and .AY) steps through them before moving on.
+- **REWIND**: back to the start of the tune; in the first 3 seconds, the previous tune.
+- **OPTIONS**: play mode, **In Order**, **Repeat** or **Shuffle**.
+- **SD ROOT**: equaliser or oscilloscope.
+- **STOP**: back to the list.
+- **Hold RECORD for 2 s**: use this tune as the screensaver music. In the file list, holding RECORD on a folder uses the whole folder.
+
+**SID song lengths**
+A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songlengths.md5** from the High Voltage SID Collection (HVSC, in its DOCUMENTS folder) into **/Chiptunes/SID**. The first time you play a SID, the player indexes it ("Indexing song lengths (once)…", a few seconds). After that, every listed tune shows its length and fades out neatly at the end. Tunes that aren't in the list play until the music repeats or goes silent, with a limit of 6 minutes.
+
+**Good to know**
+- The music plays through the player's speaker. With **Tools › Line Out Audio** it also plays from **EAR** to an amplifier; see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier).
+- While a SID plays, the screen shows **CPU a/b% xN**: how busy the player is making the sound (a) and running the C64 code (b), and how finely it's working (x2 to x8). It adjusts itself; if it ever can't keep up, the reading turns yellow.
+- Not supported: SID tunes written for two or three SID chips, and RSID tunes that need C64 BASIC.
+
 ### File list
 - Browse folders on the SD card.
 - **Search** by the start of the file name.
@@ -113,7 +146,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 | Profile | Chooses the computer system. |
 | Tools › | Opens the Tools menu (below). |
 | Help › | On-screen help: Playing a File, Saving from the Computer, Navigating Menus, Updating Firmware. |
-| AY Player › | Music player for .AY, .YM and .PSG files in the **/AY** folder and its sub-folders. Play modes: In Order, Repeat or Shuffle. Shows an equaliser or an oscilloscope. Hold RECORD for 2 s to make a tune or folder the screensaver music. |
+| Jukebox › | Music player for AY and SID chiptunes in the **/Chiptunes** folder: see [Jukebox](#jukebox). |
 | Sort | FAT (Raw), Alpha, Numeric or Type. |
 | Theme | Default, Spectrum, Oric, BBC Micro, Amstrad, or Custom (choose your own background, text, line and header colours). |
 | About | Firmware version, hardware (CPU, flash and memory) and memory in use. |
@@ -127,7 +160,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 | Menu Sounds | Turns the menu beeps ON or OFF. |
 | Line Out Audio | Also plays the Jukebox and screensaver music from the **EAR** socket, to use an amplifier. Needs a filter lead: see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier). The first time, it asks you to confirm. |
 | Brightness | Screen brightness, 10% to 100%. |
-| Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, AY Folder, My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. |
+| Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
 | Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card. |
 
