@@ -114,13 +114,11 @@ While you're choosing, **STOP** or **REWIND** cancels and keeps the system you h
 
 If the screen shows **INVALID FORMAT**, the file isn't a type the player knows or it's damaged.
 
-Your tape is loaded. Start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER; on a Spectrum 128, choose **Tape Loader**), then press the encoder to play. If your computer uses REMOTE, it starts the tape itself. See [Playing a file](#playing-a-file) for everything you can do while it plays.
+Your tape is loaded. Start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER; on a Spectrum 128, choose **Tape Loader**), then press the encoder to play. If your computer uses REMOTE, it starts the tape itself.
 
 ---
 
 ## Playing a file
-
-This carries on from [Getting started](#getting-started): you've pressed the encoder on a tape file in the file browser.
 
 ### What happens when you load a file
 1. **The player reads the file** into its memory (**Loading to PSRAM…**).
