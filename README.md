@@ -114,20 +114,13 @@ While you're choosing, **STOP** or **REWIND** cancels and keeps the system you h
 
 ### Selecting a file to load
 1. Turn the encoder to your tape file and press it.
-2. The screen shows **Loading to PSRAM…** while the file is read into the player's memory.
-3. If the file belongs to a different system, the player switches to it and shows **ACTIVE** for a moment.
-4. The **player screen** opens with the tape loaded, paused and ready to play.
+2. **The player reads the file** into its memory (**Loading to PSRAM…**).
+3. **It checks the system.** If the file belongs to a different computer from the one selected, the player switches to the right system by itself and shows its name and badge with **ACTIVE** for a moment. It also sets that system's output volume. Raw recordings (**.WAV** and **.CSW**) are the exception: they never switch, and play with the system you selected (see [Choose the system](#5-choose-the-system-the-profile)).
+4. **The player screen opens, paused at the start of the tape**, ready to go. Nothing plays until you or the computer start it:
+   - **You:** start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER; on a Spectrum 128, choose **Tape Loader**), then press the encoder.
+   - **The computer:** if it's connected to **REMOTE**, it starts the tape itself when it's ready to load, and pauses it when it stops the motor.
 
 If the screen shows **INVALID FORMAT**, the file isn't a type the player knows or it's damaged.
-
-Your tape is loaded. Start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER; on a Spectrum 128, choose **Tape Loader**), then press the encoder to play. If your computer uses REMOTE, it starts the tape itself.
-
-### What happens when you load a file
-1. **The player reads the file** into its memory (**Loading to PSRAM…**).
-2. **It checks the system.** If the file belongs to a different computer from the one selected, the player switches to the right system by itself and shows its name and badge with **ACTIVE** for a moment. It also sets that system's output volume. Raw recordings (**.WAV** and **.CSW**) are the exception: they never switch, and play with the system you selected (see [Choose the system](#5-choose-the-system-the-profile)).
-3. **The player screen opens, paused at the start of the tape**, ready to go. Nothing plays until you or the computer start it:
-   - **You:** start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER), then press the encoder.
-   - **The computer:** if it's connected to **REMOTE**, it starts the tape itself when it's ready to load, and pauses it when it stops the motor.
 
 ### The player screens
 Press **SD ROOT** to step through the four screens. Every screen has the same footer along the bottom: the time left, how far through the file it is in bytes, the system badge, the speed in baud, the phase, and the percentage played.
