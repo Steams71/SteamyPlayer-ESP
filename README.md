@@ -149,14 +149,14 @@ Press **SD ROOT** to step through the four screens. Every screen has the same fo
 | **REWIND** | Back to the start of the block that's playing (if it has only just started, the block before). **Press twice quickly** to go back to the very start of the tape. On a WAV: back 10 seconds. |
 | **OPTIONS** | Forward to the next block. On a WAV: forward 10 seconds. |
 | **Hold OPTIONS (about 1 s)** | Swaps the signal's phase (see below). |
-| **SAVE** | Zeroes the tape counter at this point, like the counter button on a real deck. |
+| **SAVE** | Zeroes the tape counter at this point, like the counter button on a real deck. On a WAV it changes the gain instead (see Volume). |
 | **SD ROOT** | Next screen. |
 | **Hold STOP (1 s)** | Stops and goes back to the file browser. |
 
 Rewinding and skipping by block works like rewinding a real tape, but exactly: handy for a multi-part game, or to try a block again. If the tape was playing it carries on from the new place; if paused, it stays paused there. The counter spins to the new position.
 
 ### Phase (normal or inverted)
-Some computers load better with the tape signal the other way up. The player starts **INVERTED**, which suits most computers. If a computer won't load, hold **OPTIONS** for about a second to swap to **NORMAL**, rewind to the start and try again. The phase is shown on every screen (a highlighted wave in the footer when it's inverted). It goes back to INVERTED when the player is switched off.
+Some computers load better with the tape signal the other way up. The player starts on **INVERTED**. If a computer won't load, hold **OPTIONS** for about a second to swap to **NORMAL**, rewind to the start and try again. The phase is shown on every screen (a highlighted wave in the footer when it's inverted). It goes back to INVERTED when the player is switched off.
 
 ### Volume
 The level going to the computer is set **digitally** for each system. Every system has its own level, chosen for reliable loading, and the player sets it each time you load a file, so normally you never need to touch it.
