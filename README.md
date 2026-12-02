@@ -177,6 +177,42 @@ With **Tools › Tape Monitor** switched **ON**, the player's speaker plays the 
   - Or press the **encoder** to rewind to the start, paused, ready to load it again.
 - **To stop part-way**, hold **STOP** for a second. Playback stops and you're back in the file browser, in the same folder, ready to choose another file.
 
+### ZX Spectrum memory snapshots
+Emulators can save a **snapshot**: a copy of the Spectrum's whole memory and processor at one moment, such as part-way through a game. The SteamyPlayer can load a snapshot into a **real Spectrum** through the cassette port, and the Spectrum carries on from exactly where the snapshot was taken.
+
+**Supported files**
+
+| File | 48K | 128K |
+|---|---|---|
+| **.Z80** (versions 1, 2 and 3, compressed or not) | ✓ | ✓ |
+| **.SZX** | ✓ | ✓ |
+| **.SNA** | ✓ | not yet |
+
+**How it works**
+A snapshot isn't a tape; it's a memory dump, so the Spectrum can't load it as it is. When you load one, the player builds a tape for it on the fly:
+1. **A short BASIC loader** that runs by itself, loads the next part and starts it.
+2. **Boot code** written specially for this snapshot. It uses the Spectrum's own loading routine in its ROM to pull in the memory.
+3. **The memory itself.**
+
+When the memory has loaded, the boot code puts everything back as it was: all the processor's registers, the border colour, the interrupt mode and, on a 128K, which memory banks were switched in. Then it jumps straight back into the program. The pulses are a little quicker than a normal Spectrum tape, but well within what the Spectrum's ROM can read.
+
+**Loading a snapshot**
+1. Select the .Z80, .SZX or .SNA file in the file browser, as for any tape. The player builds the tape (it takes a moment) and switches to the ZX Spectrum if needed.
+2. On the Spectrum:
+   - **48K snapshot:** type **LOAD ""** and press ENTER. On a 128K Spectrum, choose **48 BASIC** from the start-up menu first, then type **LOAD ""** (a 48K snapshot won't start from Tape Loader).
+   - **128K snapshot:** on a 128K Spectrum, choose **Tape Loader**.
+3. Press the encoder to play. The block list screen shows the parts as they load: *Z80 Loader*, *Loader Data*, *Boot Header*, *Boot Payload*, then *Memory Dump* (48K) or *RAM Bank 0–7* (128K).
+
+**48K and 128K**
+- **A 48K snapshot** is one block of memory (about 48 KB). It loads on any 48K or 128K Spectrum, and takes around 3 to 4 minutes.
+- **A 128K snapshot** holds all eight 16 KB memory banks, about 128 KB, so it takes roughly three times as long. It needs a 128K Spectrum. The time left is always shown on screen.
+
+The player reads what kind each snapshot is from the file itself, so there's nothing to set.
+
+**Good to know**
+- The boot code lives in the first few bytes of screen memory while it works, so a few stray dots can stay at the top of the screen until the program redraws it.
+- To keep a snapshot as an ordinary tape file that loads on any Spectrum without the SteamyPlayer, convert it to .TAP or .TZX (see [Convert File Type](#convert-file-type)).
+
 ---
 
 ## Saving a file
@@ -272,7 +308,7 @@ The recording level is set for each system, so normally you never need to change
 
 - Choose the system in **Options › Profile**. Each system has its own output volume, recording level and WAV level, set for reliable loading.
 - **Automatic system detection:** when you load a native tape file, the player checks which system it belongs to and switches to that profile for you. It shows the new system on screen for a moment, and keeps that system selected afterwards. See the next section for how each file type is recognised.
-- **Snapshots** (.Z80, .SNA, .SZX; 48K and 128K) are loaded on a real Spectrum as a tape with a fast loader.
+- **Snapshots** (.Z80, .SZX and .SNA) from emulators load into a real Spectrum, 48K and 128K: see [ZX Spectrum memory snapshots](#zx-spectrum-memory-snapshots).
 - **WAV files** play on any system.
 - **Motor control** is supported: a computer with a cassette motor relay can start and pause the player.
 
