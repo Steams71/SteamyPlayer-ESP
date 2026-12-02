@@ -29,6 +29,7 @@ The Virtual DataDeck for real 8 bit Retro systems
   - **Format:** FAT32. The player can't read cards formatted as exFAT or NTFS.
   - **Size:** any size FAT32 allows. Tested with cards up to 32 GB. Tape files are tiny, so a 4–32 GB card holds thousands of them.
   - **Cards over 32 GB** (microSDXC) come formatted as exFAT. Reformat them as FAT32 before use. Windows' own formatter won't offer FAT32 above 32 GB, so you'll need a FAT32 formatting tool. A 4–32 GB card is the easiest choice.
+  - **Speed:** not important. Any speed class will do, so there's no need to pay extra for a fast card.
   - **Brand:** buy a known brand from a reputable seller. Cheap unbranded cards are a common cause of files that won't load or cards that stop working.
 - **A USB port or USB charger** to power the player through the included lead. Any computer USB port or phone charger will do: the player uses less than 300 mA.
 - **A different cassette lead, if your computer needs one.** The included lead fits 3.5 mm sockets. A computer with another kind of cassette socket (a DIN socket, for example) needs its own lead.
