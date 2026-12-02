@@ -6,6 +6,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 ## Contents
 - [In the box and what you need](#in-the-box-and-what-you-need)
 - [Getting started](#getting-started)
+- [Playing a file](#playing-a-file)
 - [Features](#features)
   - [Systems supported](#systems-supported)
   - [Playing a tape](#playing-a-tape)
@@ -113,7 +114,67 @@ While you're choosing, **STOP** or **REWIND** cancels and keeps the system you h
 
 If the screen shows **INVALID FORMAT**, the file isn't a type the player knows or it's damaged.
 
-Your tape is loaded. Start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER; on a Spectrum 128, choose **Tape Loader**), then press the encoder to play. If your computer uses REMOTE, it starts the tape itself. See [Playing a tape](#playing-a-tape) for the controls while it plays.
+Your tape is loaded. Start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER; on a Spectrum 128, choose **Tape Loader**), then press the encoder to play. If your computer uses REMOTE, it starts the tape itself. See [Playing a file](#playing-a-file) for everything you can do while it plays.
+
+---
+
+## Playing a file
+
+This carries on from [Getting started](#getting-started): you've pressed the encoder on a tape file in the file browser.
+
+### What happens when you load a file
+1. **The player reads the file** into its memory (**Loading to PSRAM…**).
+2. **It checks the system.** If the file belongs to a different computer from the one selected, the player switches to the right system by itself and shows its name and badge with **ACTIVE** for a moment. It also sets that system's output volume. Raw recordings (**.WAV** and **.CSW**) are the exception: they never switch, and play with the system you selected (see [Choose the system](#5-choose-the-system-the-profile)).
+3. **The player screen opens, paused at the start of the tape**, ready to go. Nothing plays until you or the computer start it:
+   - **You:** start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER), then press the encoder.
+   - **The computer:** if it's connected to **REMOTE**, it starts the tape itself when it's ready to load, and pauses it when it stops the motor.
+
+### The player screens
+Press **SD ROOT** to step through the four screens. Every screen has the same footer along the bottom: the time left, how far through the file it is in bytes, the system badge, the speed in baud, the phase, and the percentage played.
+
+| Screen | What it shows |
+|---|---|
+| **1. Signal meter** | A needle meter showing the strength of the signal going to the computer, with the file name and the play / pause symbol. |
+| **2. Oscilloscope** | The tape signal drawn live as it plays, like a real oscilloscope, with its frequency (Hz) and its level in volts. |
+| **3. Block list and live hex dump** | The blocks on the tape (header, data and so on) with the one playing highlighted, and the bytes being sent, shown in hex as they go. |
+| **4. Digital dashboard** | A 4-digit tape counter, the time remaining as a large clock, the output volume as a bar, and a progress bar. The footer shows the block number here (Block 3/12). |
+
+**WAV files have their own screen**, made for recordings: a VU meter, the **GAIN** (how much the recording is boosted) and the **VOL** (output volume) as bars, whether it's playing or paused, the phase, the time, the file size and a progress bar.
+
+### Controls while a tape is loaded
+| Control | What it does |
+|---|---|
+| **Press the encoder** | Play / pause. |
+| **Turn the encoder** | Output volume (see below). |
+| **REWIND** | Back to the start of the block that's playing (if it has only just started, the block before). **Press twice quickly** to go back to the very start of the tape. On a WAV: back 10 seconds. |
+| **OPTIONS** | Forward to the next block. On a WAV: forward 10 seconds. |
+| **Hold OPTIONS (about 1 s)** | Swaps the signal's phase (see below). |
+| **SAVE** | Zeroes the tape counter at this point, like the counter button on a real deck. |
+| **SD ROOT** | Next screen. |
+| **Hold STOP (1 s)** | Stops and goes back to the file browser. |
+
+Rewinding and skipping by block works like rewinding a real tape, but exactly: handy for a multi-part game, or to try a block again. If the tape was playing it carries on from the new place; if paused, it stays paused there. The counter spins to the new position.
+
+### Phase (normal or inverted)
+Some computers load better with the tape signal the other way up. The player starts **INVERTED**, which suits most computers. If a computer won't load, hold **OPTIONS** for about a second to swap to **NORMAL**, rewind to the start and try again. The phase is shown on every screen (a highlighted wave in the footer when it's inverted). It goes back to INVERTED when the player is switched off.
+
+### Volume
+The level going to the computer is set **digitally** for each system. Every system has its own level, chosen for reliable loading, and the player sets it each time you load a file, so normally you never need to touch it.
+
+If a computer still won't load, for example one that's a bit deaf (a worn or noisy cassette input), **turn the encoder** to raise or lower the level, from 0 to 128. The dashboard and the WAV screen show it as a bar. Your change lasts for this tape; the next file you load starts at the system's level again.
+
+**For WAV files**, press **SAVE** to raise the recording's gain a step at a time (it goes round from the highest back to the lowest). Hold **SAVE** for about a second to go back to the system's own WAV gain.
+
+### Hearing the tape
+With **Tools › Tape Monitor** switched **ON**, the player's speaker plays the tape as it loads, so you hear the familiar screeches and pulses just like a real cassette.
+
+> ⚠️ **Mind your ears.** Tape data is harsh, piercing sound. At full volume it can be genuinely painful. Set the speaker's **volume wheel** low before you start, and turn it up gently. (The wheel only changes the speaker; the level going to the computer stays the same.)
+
+### When it's finished, or to stop
+- **At the end of the tape**, playback stops by itself and the progress shows 100%. Then:
+  - Press **STOP** once to go back to the file browser.
+  - Or press the **encoder** to rewind to the start, paused, ready to load it again.
+- **To stop part-way**, hold **STOP** for a second. Playback stops and you're back in the file browser, in the same folder, ready to choose another file.
 
 ---
 
@@ -167,13 +228,7 @@ Your tape is loaded. Start loading on the computer (on a Spectrum, type **LOAD "
 | WAV, CSW | **Never switch.** These are raw recordings, so they could come from any machine and play with the system you have selected. A WAV starts at that system's WAV level. |
 
 ### Playing a tape
-- **Encoder:** turn for volume, press for play / pause.
-- **REWIND:** back one block; press twice quickly to go back to the start.
-- **OPTIONS:** forward one block; hold for about 1 s to swap the signal phase (normal / inverted), for computers that need the other polarity.
-- **SAVE:** zero the tape counter, like a real deck. On a WAV, SAVE steps the gain instead, and holding it returns to the system's WAV gain.
-- **SD ROOT:** cycles the four player screens: signal meter, oscilloscope (with frequency and level), block list with live hex dump, and digital dashboard.
-- **STOP:** hold for 1 s to stop and go back to the file list.
-- A real-time tape counter shows the position; it spins to the new reading on rewind / fast forward.
+See [Playing a file](#playing-a-file): the player screens, rewind and fast forward, phase, volume and the tape monitor.
 
 ### Saving from the computer
 - Start recording on the player, then type SAVE on the computer.
