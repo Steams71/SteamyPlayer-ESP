@@ -43,7 +43,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 
 ## Getting started
 
-This walks you from an empty microSD card to a ZX Spectrum tape loaded in the player, ready to play. Other computers work the same way; only the system you choose is different.
+This walks you from an empty microSD card to choosing a ZX Spectrum tape to load. Other computers work the same way; only the system you choose is different.
 
 ### 1. Put your tape files on the microSD card
 1. On your PC or Mac, check the card is formatted **FAT32** (see [What you need](#what-you-need)).
@@ -108,7 +108,11 @@ To choose the system yourself:
 
 While you're choosing, **STOP** or **REWIND** cancels and keeps the system you had. The player remembers your choice when it's switched off.
 
-### 6. Load the file
+---
+
+## Playing a file
+
+### Selecting a file to load
 1. Turn the encoder to your tape file and press it.
 2. The screen shows **Loading to PSRAM…** while the file is read into the player's memory.
 3. If the file belongs to a different system, the player switches to it and shows **ACTIVE** for a moment.
@@ -117,10 +121,6 @@ While you're choosing, **STOP** or **REWIND** cancels and keeps the system you h
 If the screen shows **INVALID FORMAT**, the file isn't a type the player knows or it's damaged.
 
 Your tape is loaded. Start loading on the computer (on a Spectrum, type **LOAD ""** and press ENTER; on a Spectrum 128, choose **Tape Loader**), then press the encoder to play. If your computer uses REMOTE, it starts the tape itself.
-
----
-
-## Playing a file
 
 ### What happens when you load a file
 1. **The player reads the file** into its memory (**Loading to PSRAM…**).
