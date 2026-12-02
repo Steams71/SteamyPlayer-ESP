@@ -21,13 +21,14 @@ The Virtual DataDeck for real 8 bit Retro systems
 
 ### In the box
 - The SteamyPlayer.
-- A 100 cm 3.5 mm mono audio lead.
+- A 1 m 3.5 mm mono audio lead.
+- A 1 m USB-C to USB-A lead.
 
 ### What you need
-- **An SD card.** One isn't included, so you can choose your own.
+- **A microSD card.** One isn't included, so you can choose your own.
   - **Format:** FAT32. The player can't read cards formatted as exFAT or NTFS.
   - **Size:** any size FAT32 allows. Tested with cards up to 32 GB. Tape files are tiny, so a 4–32 GB card holds thousands of them.
-  - **Cards over 32 GB** (SDXC) come formatted as exFAT. Reformat them as FAT32 before use. Windows' own formatter won't offer FAT32 above 32 GB, so you'll need a FAT32 formatting tool. A 4–32 GB card is the easiest choice.
+  - **Cards over 32 GB** (microSDXC) come formatted as exFAT. Reformat them as FAT32 before use. Windows' own formatter won't offer FAT32 above 32 GB, so you'll need a FAT32 formatting tool. A 4–32 GB card is the easiest choice.
   - **Brand:** buy a known brand from a reputable seller. Cheap unbranded cards are a common cause of files that won't load or cards that stop working.
 - **A different cassette lead, if your computer needs one.** The included lead fits 3.5 mm sockets. A computer with another kind of cassette socket (a DIN socket, for example) needs its own lead.
 
