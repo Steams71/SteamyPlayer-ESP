@@ -1,7 +1,7 @@
 # SteamyPlayer-ESP
 The Virtual DataDeck for real 8 bit Retro systems
 
-> **Work in progress.** This manual is being written alongside the firmware and will grow as features are finished and tested.
+> 🚧 **Under construction.** The SteamyPlayer firmware and this manual are still being developed. Features, screens and instructions may change, and new sections will be added as features are finished and tested.
 
 ## Contents
 - [In the box and what you need](#in-the-box-and-what-you-need)
@@ -388,7 +388,7 @@ A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songle
 | Brightness | Screen brightness, 10% to 100%. |
 | Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
-| Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card. |
+| Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card. (Full instructions coming soon.) |
 
 ### File manager
 **Tools › File Manager** lets you look after the files on the card from the player itself, without taking the card out.
