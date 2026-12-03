@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 64 64">
+  <title>ENCODER (turn and press)</title>
+  <rect width="64" height="64" rx="10" fill="#2F2F2F"/>
+  <g fill="none" stroke="#E9E9E9" stroke-width="6">
+    <path d="M29 15 A19 19 0 0 0 15 37"/>
+    <path d="M35 15 A19 19 0 0 1 49 37"/>
+  </g>
+  <path d="M8 35 L22 35 L14 49 Z" fill="#E9E9E9"/>
+  <path d="M56 35 L42 35 L50 49 Z" fill="#E9E9E9"/>
+</svg>
