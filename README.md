@@ -282,7 +282,7 @@ The recording level is set for each system, so normally you never need to change
 - Built-in **Jukebox** for chiptunes: AY music (.AY, .YM, .PSG) and Commodore 64 SID music (.SID, PSID and RSID), with an equaliser and an oscilloscope, folder albums, playlists (coming soon), and Line Out to an amplifier.
 - Tape monitor speaker, so you hear the tape while it loads or saves.
 - Screensavers with music.
-- Colour screen with themes and adjustable brightness.
+- Colour screen with 12 themes and adjustable brightness.
 
 ### Systems supported
 
@@ -374,7 +374,7 @@ A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songle
 | Help › | On-screen help: Playing a File, Saving from the Computer, Navigating Menus, Updating Firmware. |
 | Jukebox › | Music player for AY and SID chiptunes in the **/Chiptunes** folder: see [Jukebox](#jukebox). |
 | Sort | FAT (Raw), Alpha, Numeric or Type. |
-| Theme | Default, Spectrum, Oric, BBC Micro, Amstrad, or Custom (choose your own background, text, line and header colours). |
+| Theme | Cool (the standard black, cyan and white look), LCD, Phosphor, Amber, Spectrum, C64, CPC, Teletext, Pocket, Dark Mode, High Contrast or Synthwave. Turn the dial to preview each one, press to keep it, or press Rewind or Stop to go back to the one you had. Each theme keeps all text, meters and the STEAMYPLAYER ESP logo readable. |
 | About | Firmware version, hardware (CPU, flash and memory) and memory in use. |
 
 ### Tools menu
