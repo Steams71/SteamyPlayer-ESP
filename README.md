@@ -323,7 +323,7 @@ The recording level is set for each system, so normally you never need to change
 | Acorn Atom | TAP, UEF, CSW, WAV | TAP, CSW, WAV | Awaiting testing |
 | Apple II / II+ / IIe | BIN, CAS, CSW, WAV | BIN, CSW, WAV | Awaiting testing |
 | Mattel Aquarius | CAQ, CSW, WAV | CAQ, CSW, WAV | Load and save |
-| Atari 2600 (Starpath Supercharger tape loader) | Supercharger tape files | – (the Supercharger only loads) | In production |
+| Atari 2600 (Starpath Supercharger tape loader) | Supercharger tape files | – (the Supercharger only loads) | In development |
 
 - Choose the system in **Options › Profile**. Each system has its own output volume, recording level and WAV level, set for reliable loading.
 - **Automatic system detection:** when you load a native tape file, the player checks which system it belongs to and switches to that profile for you. It shows the new system on screen for a moment, and keeps that system selected afterwards. See the next section for how each file type is recognised.
