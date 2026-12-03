@@ -94,7 +94,7 @@ The SteamyPlayer takes the place of a cassette recorder, so it connects the same
 | | | What it's for |
 |:---:|---|---|
 | <img src="images/sockets/power.png" width="60" alt="Power symbol"> | **Power** (USB-C socket) | Power for the player, from the included USB-C lead. |
-| <img src="images/sockets/reset.png" width="60" alt="Reset symbol"> | **Reset** button | Restarts the player, like unplugging it and plugging it back in. Use it if the player ever stops responding. A recording in progress is lost, but files already on the card are safe. |
+| <img src="images/sockets/reset.png" width="60" alt="Reset symbol"> | **Reset** button | Restarts the player, like unplugging it and plugging it back in. Use it if the player ever stops responding. A recording in progress is lost, so avoid pressing it while the player is saving or copying a file. |
 
 > If there's no card in the player, the screen shows **INSERT SD CARD**. Just push the card in; the player carries on by itself.
 >
