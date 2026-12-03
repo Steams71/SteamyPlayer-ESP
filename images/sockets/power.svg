@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 64 64">
+  <title>Power</title>
+  <rect width="64" height="64" rx="10" fill="#2F2F2F"/>
+  <path d="M22 20 A16 16 0 1 0 42 20" fill="none" stroke="#E2E2E2" stroke-width="6" stroke-linecap="round"/>
+  <line x1="32" y1="12" x2="32" y2="31" stroke="#E2E2E2" stroke-width="6" stroke-linecap="round"/>
+</svg>

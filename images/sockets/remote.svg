@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 64 64">
+  <title>REMOTE socket</title>
+  <rect width="64" height="64" rx="10" fill="#2F2F2F"/>
+  <rect x="22" y="10" width="20" height="44" fill="#0E7EC1"/>
+  <circle cx="32" cy="20" r="4" fill="#2F2F2F"/>
+  <circle cx="32" cy="31" r="4" fill="#2F2F2F"/>
+  <rect x="26" y="40" width="12" height="8" fill="none" stroke="#2F2F2F" stroke-width="2.5"/>
+</svg>

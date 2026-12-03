@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 64 64">
+  <title>Reset</title>
+  <rect width="64" height="64" rx="10" fill="#2F2F2F"/>
+  <path d="M38 16.5 A17 17 0 1 1 26 16.5" fill="none" stroke="#E4E4E4" stroke-width="6"/>
+  <path d="M34 9 L46 15 L36 24 Z" fill="#E4E4E4"/>
+</svg>

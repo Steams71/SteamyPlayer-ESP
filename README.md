@@ -73,11 +73,11 @@ The player makes its own folders when it needs them, such as **/Saves** for prog
 ### 2. Connect the player to your computer
 The SteamyPlayer takes the place of a cassette recorder, so it connects the same way, socket for socket:
 
-| Socket on the player | Plug | Connects to | Used for |
-|---|---|---|---|
-| **EAR** | 3.5 mm | The computer's **EAR** (cassette in / load) | Loading: the tape plays from here into the computer. |
-| **MIC** | 3.5 mm | The computer's **MIC** (cassette out / save) | Saving: the computer's SAVE goes into the player. |
-| **REMOTE** | 2.5 mm | The computer's motor (remote) plug, if it has one | Lets the computer start and pause the tape by itself. |
+| | Socket on the player | Plug | Connects to | Used for |
+|:---:|---|---|---|---|
+| <img src="images/sockets/play.png" width="60" alt="PLAY symbol"> | **EAR** (marked with the green PLAY symbol) | 3.5 mm | The computer's **EAR** (cassette in / load) | Loading: the tape plays from here into the computer. |
+| <img src="images/sockets/mic.png" width="60" alt="MIC symbol"> | **MIC** (marked with the red record symbol) | 3.5 mm | The computer's **MIC** (cassette out / save) | Saving: the computer's SAVE goes into the player. |
+| <img src="images/sockets/remote.png" width="60" alt="REMOTE symbol"> | **REMOTE** (marked with the blue remote symbol) | 2.5 mm | The computer's motor (remote) plug, if it has one | Lets the computer start and pause the tape by itself. |
 
 **EAR is all you need to load.** For a ZX Spectrum, plug the included 3.5 mm lead into **EAR** on the player and **EAR** on the Spectrum. (You only need MIC as well when you want to save from the computer; see [Saving a file](#saving-a-file).)
 
@@ -87,9 +87,14 @@ The SteamyPlayer takes the place of a cassette recorder, so it connects the same
 
 ### 3. Insert the card and switch on
 1. Push the microSD card into the player's card slot.
-2. Plug the USB-C lead into the player and the other end into a USB port or USB charger.
+2. Plug the USB-C lead into the player's **power** socket and the other end into a USB port or USB charger. There's no on/off switch: the player starts as soon as it has power.
 3. The start-up screen shows **Please Wait…**, with the system the player is set to underneath, for example **Active: ZX Spectrum**.
 4. After a few seconds the **file browser** opens, showing the files and folders on the card. The folder you're in is shown at the top.
+
+| | | What it's for |
+|:---:|---|---|
+| <img src="images/sockets/power.png" width="60" alt="Power symbol"> | **Power** (USB-C socket) | Power for the player, from the included USB-C lead. |
+| <img src="images/sockets/reset.png" width="60" alt="Reset symbol"> | **Reset** button | Restarts the player, like unplugging it and plugging it back in. Use it if the player ever stops responding. A recording in progress is lost, but files already on the card are safe. |
 
 > If there's no card in the player, the screen shows **INSERT SD CARD**. Just push the card in; the player carries on by itself.
 >
