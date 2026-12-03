@@ -313,15 +313,15 @@ The recording level is set for each system, so normally you never need to change
 | System | Plays | Saves (from the computer) | Tested on real hardware |
 |---|---|---|---|
 | ZX Spectrum | TAP, TZX, Z80, SNA, SZX, CSW, WAV | TAP, TZX, CSW, WAV | Load and save |
-| ZX80 / ZX81 | P, 81, O, 80, S, TZX, CSW, WAV | P (ZX81), O (ZX80), CSW, WAV | Being tested |
+| ZX80 / ZX81 | P, 81, O, 80, S, TZX, CSW, WAV | P (ZX81), O (ZX80), CSW, WAV | Load; save to come |
 | Amstrad CPC | CDT, CSW, WAV | CDT, CSW, WAV | Load and save |
 | BBC Micro / Electron | UEF, CSW, WAV | UEF, CSW, WAV | Load and save (1200 baud) |
 | MSX / MSX2 | CAS, TSX, CSW, WAV | CAS, TSX, CSW, WAV | Load and save |
 | Oric 1 / Atmos | TAP, CSW, WAV | TAP, CSW, WAV | Load and save |
 | Dragon 32/64 | CAS, CSW, WAV | CAS, CSW, WAV | Load; save to come |
 | TRS-80 Color Computer (CoCo) | CAS, CSW, WAV | CAS, CSW, WAV | Load; save to come |
-| Acorn Atom | TAP, UEF, CSW, WAV | TAP, CSW, WAV | Awaiting testing |
-| Apple II / II+ / IIe | BIN, CAS, CSW, WAV | BIN, CSW, WAV | Awaiting testing |
+| Acorn Atom | TAP, UEF, CSW, WAV | TAP, CSW, WAV | In development |
+| Apple II / II+ / IIe | BIN, CAS, CSW, WAV | BIN, CSW, WAV | In development |
 | Mattel Aquarius | CAQ, CSW, WAV | CAQ, CSW, WAV | Load and save |
 | Atari 2600 (Starpath Supercharger tape loader) | Supercharger tape files | – (the Supercharger only loads) | In development |
 
