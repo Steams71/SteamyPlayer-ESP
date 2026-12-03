@@ -320,9 +320,10 @@ The recording level is set for each system, so normally you never need to change
 | Oric 1 / Atmos | TAP, CSW, WAV | TAP, CSW, WAV | Load and save |
 | Dragon 32/64 | CAS, CSW, WAV | CAS, CSW, WAV | Load; save to come |
 | TRS-80 Color Computer (CoCo) | CAS, CSW, WAV | CAS, CSW, WAV | Load; save to come |
-| Acorn Atom | TAP, UEF, CSW, WAV | TAP, CSW, WAV | Awaiting owners' reports |
-| Apple II / II+ / IIe | BIN, CAS, CSW, WAV | BIN, CSW, WAV | Awaiting owners' reports |
+| Acorn Atom | TAP, UEF, CSW, WAV | TAP, CSW, WAV | Awaiting testing |
+| Apple II / II+ / IIe | BIN, CAS, CSW, WAV | BIN, CSW, WAV | Awaiting testing |
 | Mattel Aquarius | CAQ, CSW, WAV | CAQ, CSW, WAV | Load and save |
+| Atari 2600 (Starpath Supercharger tape loader) | Supercharger tape files | – (the Supercharger only loads) | In production |
 
 - Choose the system in **Options › Profile**. Each system has its own output volume, recording level and WAV level, set for reliable loading.
 - **Automatic system detection:** when you load a native tape file, the player checks which system it belongs to and switches to that profile for you. It shows the new system on screen for a moment, and keeps that system selected afterwards. See the next section for how each file type is recognised.
