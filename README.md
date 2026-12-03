@@ -20,6 +20,7 @@ The Virtual DataDeck for real 8 bit Retro systems
   - [File manager](#file-manager)
 - [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier)
 - [Convert File Type](#convert-file-type)
+- [Updating the firmware](#updating-the-firmware)
 
 ---
 
@@ -411,7 +412,7 @@ A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songle
 | Brightness | Screen brightness, 10% to 100%. |
 | Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
-| Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card. (Full instructions coming soon.) |
+| Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card: see [Updating the firmware](#updating-the-firmware). |
 
 ### File manager
 **Tools › File Manager** lets you look after the files on the card from the player itself, without taking the card out.
@@ -573,3 +574,55 @@ The other types are decoded files. They need a standard loader that the player's
 - **The loaded tape is cleared.** Converting uses the player's tape memory, so any tape loaded in the player is unloaded. Load it again afterwards.
 - **The original file is never changed.** The converted copy goes to /Saves.
 - **Example:** Converting a .WAV of *Pssst* to .TZX, then that .TZX to .TAP, gave identical data in all three files, and both converted files loaded on a real Spectrum.
+
+---
+
+## Updating the firmware
+
+New firmware adds features and fixes problems. The player updates itself from the SD card, and keeps all your settings.
+
+### Which version you have
+The version is shown at the bottom right of most screens (for example **6.40**), and in **Options › About**.
+
+### What you need
+A new firmware comes as two files with the same name:
+- **The firmware**, for example `SteamyPlayer_6.40_03122026.bin`: the version (6.40) and the date it was made (03 Dec 2026) are in the name.
+- **Its release notes**, for example `SteamyPlayer_6.40_03122026.txt`: what's new. The player shows these before you install.
+
+### Installing an update
+1. **Copy both files into the `/System` folder** on the microSD card. If the card has no `/System` folder, make one, at the top level of the card.
+2. Put the card in the player and power it from the USB lead.
+3. Go to **Options › Tools › Update Firmware**. The player reads the folder and lists every firmware file in it, newest first.
+4. **Choose the file:** turn the encoder to highlight it, then press the encoder.
+5. **The player checks the file** before it changes anything: a tick appears as each check passes. **STOP** cancels.
+6. **Check the details:** the screen shows your version and the new one, for example **v6.38 → v6.40**. Press **OPTIONS** to read what's new (STOP to go back).
+7. **Hold SAVE for 2 seconds** to install. A ring fills while you hold it; let go early and nothing happens. This stops an update starting by accident.
+8. **Wait while it installs.** The screen shows the progress. **Don't unplug the player or take the card out** until it has finished.
+9. The player shows **UPDATE COMPLETE** and restarts by itself. The file browser then shows **Now running v6.40** once: press any button.
+
+After a successful update the file is renamed with **.done** on the end (for example `SteamyPlayer_6.40_03122026.bin.done`), so it isn't offered again. You can delete it from the card.
+
+### The firmware list
+
+| Label | Means |
+|---|---|
+| **NEWER** (green) | A later version than the one you have. This is the normal update. |
+| **SAME** | The version you already have. Installing it puts the same firmware on again, which can help if something isn't working right. |
+| **OLDER** (yellow) | An earlier version. The player warns you before it installs it. Only go back to an older version if you've been asked to, or if the newer one has a problem. |
+| **?** | The version can't be read. It may not be SteamyPlayer firmware. The player warns you before it installs it. |
+
+Firmware from before version 6.40 shows its version without a date.
+
+### The checks
+Before anything is written, the player reads the whole file and checks that:
+- it's **SteamyPlayer firmware**;
+- it's **made for this player's chip** (ESP32-S3);
+- it **fits** in the space for updates;
+- it **isn't damaged**: every firmware file carries a checksum of itself, and the player works it out again and compares the two.
+
+If any check fails, the player says why and nothing is changed. Copy the file onto the card again and try once more.
+
+### If something goes wrong
+The player writes the new firmware into a separate area of its memory, and only switches over once all of it has been written and checked. So if an update can't finish, for example the card is pulled out or the power goes off, the player **keeps the firmware it had**. The screen says **UPDATE STOPPED**, gives the reason, and confirms **Your player is unchanged and still running** the version you had.
+
+If the player ever won't start after an update, contact **steamysretrolab@btinternet.com** for help.
