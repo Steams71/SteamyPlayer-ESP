@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 64 64">
   <title>SD ROOT button</title>
   <rect width="64" height="64" rx="10" fill="#2F2F2F"/>
   <path d="M10 16 h16 l5 6 h23 v28 h-44 z" fill="#88154A"/>
