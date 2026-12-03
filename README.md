@@ -325,6 +325,8 @@ The recording level is set for each system, so normally you never need to change
 | Mattel Aquarius | CAQ, CSW, WAV | CAQ, CSW, WAV | Load and save |
 | Atari 2600 (Starpath Supercharger tape loader) | Supercharger tape files | – (the Supercharger only loads) | In development |
 
+> 💡 **More systems on the way.** My aim is to bring as many tape-based computers to the SteamyPlayer as I can. New systems arrive as firmware updates (see [Updating the firmware](#updating-the-firmware)). Is there a machine you'd like to see supported? Get in touch at **steamysretrolab@btinternet.com**.
+
 - Choose the system in **Options › Profile**. Each system has its own output volume, recording level and WAV level, set for reliable loading.
 - **Automatic system detection:** when you load a native tape file, the player checks which system it belongs to and switches to that profile for you. It shows the new system on screen for a moment, and keeps that system selected afterwards. See the next section for how each file type is recognised.
 - **Snapshots** (.Z80, .SZX and .SNA) from emulators load into a real Spectrum, 48K and 128K: see [ZX Spectrum memory snapshots](#zx-spectrum-memory-snapshots).
