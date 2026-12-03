@@ -623,6 +623,8 @@ Before anything is written, the player reads the whole file and checks that:
 If any check fails, the player says why and nothing is changed. Copy the file onto the card again and try once more.
 
 ### If something goes wrong
-The player writes the new firmware into a separate area of its memory, and only switches over once all of it has been written and checked. So if an update can't finish, for example the card is pulled out or the power goes off, the player **keeps the firmware it had**. The screen says **UPDATE STOPPED**, gives the reason, and confirms **Your player is unchanged and still running** the version you had.
+The player writes the new firmware into a separate area of its memory, and only switches over once all of it has been written and checked. So if an update can't finish, the player **keeps the firmware it had**:
+- If the file can't be read or written, for example the card is pulled out, the screen says **UPDATE STOPPED**, gives the reason, and confirms **Your player is unchanged and still running** the version you had.
+- If the power goes off part-way, the player simply starts with the version it had next time it's switched on. Run the update again.
 
 If the player ever won't start after an update, contact **steamysretrolab@btinternet.com** for help.
