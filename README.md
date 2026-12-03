@@ -48,12 +48,12 @@ Each button is colour coded and marked with its symbol. Their main jobs are belo
 
 | | Button | What it does |
 |:---:|---|---|
-| <img src="images/buttons/encoder.svg" width="80" alt="Encoder"> | **ENCODER** (the dial, white) | **Turn** to move through lists and menus, choose a setting or change the volume. **Press** to open, select or confirm, and to play / pause a tape or tune. On the keyboard, **hold** it to save the name. |
-| <img src="images/buttons/rewind.svg" width="80" alt="REWIND"> | **REWIND** (white) | Goes **back**: up a folder, out of a menu, or cancels. While a tape plays: back to the start of the block (press twice for the start of the tape). |
-| <img src="images/buttons/stop.svg" width="80" alt="STOP"> | **STOP** (green) | **Stops** and goes back. In the file browser it pages up the list; **hold for 2 s** to search. While a tape plays, **hold for 1 s** to stop and return to the files. |
-| <img src="images/buttons/save.svg" width="80" alt="SAVE"> | **SAVE** (red, the record button) | **Records** a program saved from your computer: see [Saving a file](#saving-a-file). Elsewhere: zeroes the tape counter; in the File Manager, **hold for 2 s** to choose a file. In the Jukebox it's called **RECORD**: hold it to set the screensaver music. |
-| <img src="images/buttons/options.svg" width="80" alt="OPTIONS"> | **OPTIONS** (blue) | Opens the **Options** menu. While a tape plays: forward to the next block, or **hold for 1 s** to swap the phase. In the Jukebox: the play mode. |
-| <img src="images/buttons/root.svg" width="80" alt="SD ROOT"> | **SD ROOT** (purple, the folder) | Pages **down** lists, and steps through the player screens. In the file browser, **hold for 1.5 s** to read the card again after swapping it. |
+| <img src="images/buttons/encoder.png" width="80" alt="Encoder"> | **ENCODER** (the dial, white) | **Turn** to move through lists and menus, choose a setting or change the volume. **Press** to open, select or confirm, and to play / pause a tape or tune. On the keyboard, **hold** it to save the name. |
+| <img src="images/buttons/rewind.png" width="80" alt="REWIND"> | **REWIND** (white) | Goes **back**: up a folder, out of a menu, or cancels. While a tape plays: back to the start of the block (press twice for the start of the tape). |
+| <img src="images/buttons/stop.png" width="80" alt="STOP"> | **STOP** (green) | **Stops** and goes back. In the file browser it pages up the list; **hold for 2 s** to search. While a tape plays, **hold for 1 s** to stop and return to the files. |
+| <img src="images/buttons/save.png" width="80" alt="SAVE"> | **SAVE** (red, the record button) | **Records** a program saved from your computer: see [Saving a file](#saving-a-file). Elsewhere: zeroes the tape counter; in the File Manager, **hold for 2 s** to choose a file. In the Jukebox it's called **RECORD**: hold it to set the screensaver music. |
+| <img src="images/buttons/options.png" width="80" alt="OPTIONS"> | **OPTIONS** (blue) | Opens the **Options** menu. While a tape plays: forward to the next block, or **hold for 1 s** to swap the phase. In the Jukebox: the play mode. |
+| <img src="images/buttons/root.png" width="80" alt="SD ROOT"> | **SD ROOT** (purple, the folder) | Pages **down** lists, and steps through the player screens. In the file browser, **hold for 1.5 s** to read the card again after swapping it. |
 
 > 💡 **Lost?** In menus and settings, **REWIND** or **STOP** goes back a step and cancels without changing anything. In the file browser, **REWIND** goes up a folder.
 
