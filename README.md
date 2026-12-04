@@ -315,7 +315,7 @@ The recording level is set for each system, so normally you never need to change
 | System | Plays | Saves (from the computer) | Tested on real hardware |
 |---|---|---|---|
 | ZX Spectrum | TAP, TZX, Z80, SNA, SZX, CSW, WAV | TAP, TZX, CSW, WAV | Load and save |
-| ZX80 / ZX81 | P, 81, O, 80, S, TZX, CSW, WAV | P (ZX81), O (ZX80), CSW, WAV | Load; save to come |
+| ZX80 / ZX81 | P, 81, O, 80, S, TZX, CSW, WAV | CSW, WAV (not reliable) | Load. Saving to WAV / CSW is not reliable: the ZX81's save signal is weak, and noise on the recording can make the ZX81 stop loading it back early. |
 | Amstrad CPC | CDT, CSW, WAV | CDT, CSW, WAV | Load and save |
 | BBC Micro / Electron | UEF, CSW, WAV | UEF, CSW, WAV | Load and save (1200 baud) |
 | MSX / MSX2 | CAS, TSX, CSW, WAV | CAS, TSX, CSW, WAV | Load and save |
