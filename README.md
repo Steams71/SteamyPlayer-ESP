@@ -305,7 +305,7 @@ The recording level is set for each system, so normally you never need to change
 - Plays tape files from an SD card into the cassette port of 8-bit computers, in real time and with exact timing.
 - Records programs saved from the computer and turns them back into tape files, as decoded files (.TAP, .TZX, .CDT, .UEF, .CAS…) or as exact raw recordings (.WAV, .CSW).
 - Converts tape files from one type to another on the player.
-- Built-in **Jukebox** for chiptunes: AY music (.AY, .YM, .PSG) and Commodore 64 SID music (.SID, PSID and RSID), with an equaliser and an oscilloscope, folder albums, playlists (coming soon), and Line Out to an amplifier.
+- Built-in **Jukebox** for chiptunes: AY music (.AY, .YM, .PSG) and Commodore 64 SID music (.SID, PSID and RSID), with an equaliser and an oscilloscope, folder albums, your own playlists, and Line Out to an amplifier.
 - Tape monitor speaker, so you hear the tape while it loads or saves.
 - Screensavers with music (in development).
 - Colour screen with 12 themes and adjustable brightness.
@@ -366,11 +366,13 @@ See [Saving a file](#saving-a-file): setting up the leads, recording, the SAVE A
 **Where the music goes**
 - Put your tunes in the **/Chiptunes** folder on the SD card: AY tunes in **/Chiptunes/AY**, SID tunes in **/Chiptunes/SID**. You can make folders inside those, as many levels deep as you like. The folders are made the first time you open the Jukebox.
 - Each folder plays like an album: next, previous and shuffle stay inside the folder the tune came from.
-- **Playlists** (coming soon): build your own lists on the player, mixing AY and SID tunes. They'll be kept in **/Chiptunes/Playlists**.
+- **Playlists**: build your own lists on the player, mixing AY and SID tunes from any folders. See [Playlists](#playlists) below.
 
 **File list**
 - **Turn** the encoder to choose; **press** to open a folder or play a tune.
 - **SD ROOT** / **OPTIONS**: page down / up. **REWIND**: up one folder. **STOP**: back to Options.
+- **SAVE**: start a new playlist (see below).
+- **Hold RECORD for 2 s** on a tune: use it as the screensaver music (**My Tune**). On a playlist: use the playlist (**Playlist**).
 
 **Player**
 - **Press** the encoder: play / pause.
@@ -379,12 +381,39 @@ See [Saving a file](#saving-a-file): setting up the leads, recording, the SAVE A
 - **OPTIONS**: play mode, **In Order**, **Repeat** or **Shuffle**.
 - **SD ROOT**: equaliser or oscilloscope.
 - **STOP**: back to the list.
-- **Hold RECORD for 2 s**: use this tune as the screensaver music. In the file list, holding RECORD on a folder uses the whole folder.
+- **Hold RECORD for 2 s**: use this tune as the screensaver music (**My Tune**).
 
-**SID song lengths**
+#### Playlists
+
+Your playlists are kept in **/Chiptunes/Playlists**. In the Jukebox they're always at the top of the list, under **[PLAYLISTS]**.
+
+*Making a playlist*
+1. In the Jukebox file list, press **SAVE**. The header changes to **NEW PLAYLIST**, with the number of tunes chosen on the right.
+2. Browse the folders as normal: the encoder opens a folder and **REWIND** goes back up.
+3. **Press** a tune to add it. It's marked with a **+**. Press a marked tune again to take it out. The tunes play in the order you add them.
+4. When you've finished, press **SAVE**. At **FINISHED?**, press the encoder to go on, or **STOP** to carry on choosing.
+5. Type a name on the keyboard (it suggests PLAYLIST_1, PLAYLIST_2 and so on) and **hold the encoder** to save it.
+
+To give up without saving, press **STOP**. If you've chosen any tunes, the player asks first.
+
+*Playing a playlist*
+Open **[PLAYLISTS]** and press a playlist (shown as **[LIST]** and its name). Its tunes are listed in order: press one to play from there. A playlist plays like a folder: next, previous, In Order, Repeat and Shuffle all stay inside it. **REWIND** goes back to your playlists.
+
+*Changing a playlist*
+- **Add or remove tunes:** open the playlist and press **SAVE**. Its tunes are already marked with a **+**. Add and remove tunes as when making one, then press **SAVE** and keep the same name to replace it. (A new name saves a copy and leaves the original as it was.)
+- **Change the order:** open the playlist and **hold the encoder** on a tune for about half a second to pick it up. **Turn** to move it, then **press** to drop it. The new order is saved straight away. **STOP** puts it back where it was.
+- **Rename or delete:** a playlist is an ordinary file, so use the [File manager](#file-manager).
+
+*If a tune goes missing*
+If a tune in a playlist has been deleted or moved, it's shown dimmed with **(missing)**, and the playlist skips it when playing. Put the file back where it was and it plays again, or edit the playlist to take it out.
+
+*The playlist file*
+A playlist is a plain text (.TXT) file with one tune per line, written as its full path on the card, for example `/Chiptunes/SID/Last_Ninja.sid`. Lines starting with `#` are ignored. You can read it in the [text viewer](#text-viewer), or write and edit playlists on a computer.
+
+#### SID song lengths
 A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songlengths.md5** from the High Voltage SID Collection (HVSC, in its DOCUMENTS folder) into **/Chiptunes/SID**. The first time you play a SID, the player indexes it ("Indexing song lengths (once)…", a few seconds). After that, every listed tune shows its length and fades out neatly at the end. Tunes that aren't in the list play until the music repeats or goes silent, with a limit of 6 minutes.
 
-**Good to know**
+#### Good to know
 - The music plays through the player's speaker. With **Tools › Line Out Audio** it also plays from **EAR** to an amplifier; see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier).
 - While a SID plays, the screen shows **CPU a/b% xN**: how busy the player is making the sound (a) and running the C64 code (b), and how finely it's working (x2 to x8). It adjusts itself; if it ever can't keep up, the reading turns yellow.
 - Not supported: SID tunes written for two or three SID chips, and RSID tunes that need C64 BASIC.
@@ -427,7 +456,7 @@ The footer shows which lines you're looking at, for example **Ln 11-20 / 85**. T
 | Menu Sounds | Turns the menu beeps ON or OFF. |
 | Line Out Audio | Also plays the Jukebox and screensaver music from the **EAR** socket, to use an amplifier. Needs a filter lead: see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier). The first time, it asks you to confirm. |
 | Brightness | Screen brightness, 10% to 100%. |
-| Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. **In development:** the screensavers and their settings may change before release. |
+| Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or Playlist. To choose **My Tune** or **Playlist**, hold RECORD for 2 s on a tune or a playlist in the [Jukebox](#jukebox). **Order** for Chiptunes and Playlist: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. **In development:** the screensavers and their settings may change before release. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
 | Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card: see [Updating the firmware](#updating-the-firmware). |
 
