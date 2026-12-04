@@ -411,7 +411,19 @@ If a tune in a playlist has been deleted or moved, it's shown dimmed with **(mis
 A playlist is a plain text (.TXT) file with one tune per line, written as its full path on the card, for example `/Chiptunes/SID/Last_Ninja.sid`. Lines starting with `#` are ignored. You can read it in the [text viewer](#text-viewer), or write and edit playlists on a computer.
 
 #### SID song lengths
-A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songlengths.md5** from the High Voltage SID Collection (HVSC, in its DOCUMENTS folder) into **/Chiptunes/SID**. The first time you play a SID, the player indexes it ("Indexing song lengths (once)…", a few seconds). After that, every listed tune shows its length and fades out neatly at the end. Tunes that aren't in the list play until the music repeats or goes silent, with a limit of 6 minutes.
+A .SID file doesn't say how long its tunes are: on a real C64 the music just keeps looping. For exact lengths, the player uses the song length list from the High Voltage SID Collection (HVSC), **Songlengths.md5**. It isn't supplied with the SteamyPlayer, but it's free to download.
+
+**Setting it up (once)**
+1. Download the High Voltage SID Collection from its official site, [hvsc.c64.org](https://hvsc.c64.org/).
+2. In the download, find **Songlengths.md5** in the **DOCUMENTS** folder.
+3. Copy it onto the SD card, into the **/Chiptunes/SID** folder. It must be on the card: the player can't see it anywhere else.
+4. Play any SID in the Jukebox. The first time, the top of the screen shows **Indexing song lengths (once)…** for a few seconds while the player makes a quick index of it (**Songlengths.idx**, next to it). After that, tunes start straight away.
+
+**With the list**, every tune in it shows its length, the progress bar moves, and the tune fades out neatly at its end, then the next tune (or the next tune in the file) plays. When a newer HVSC comes out, just copy its Songlengths.md5 over the old one; the player rebuilds its index by itself.
+
+**Without the list**, or for a tune that isn't in it, the time shows **--:--** and the progress bar doesn't move. The tune still ends by itself: when it goes quiet for a few seconds, or once the player hears it repeat (that takes one pass plus about a minute), or after 6 minutes at most. So a tune can play on for a while before the next one starts.
+
+The list only matches the SID files exactly as they are in HVSC. A tune from somewhere else, or one that has been changed, plays as an unlisted tune.
 
 #### Good to know
 - The music plays through the player's speaker. With **Tools › Line Out Audio** it also plays from **EAR** to an amplifier; see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier).
