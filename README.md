@@ -1,7 +1,7 @@
 # SteamyPlayer-ESP
 The Virtual DataDeck for real 8 bit Retro systems
 
-> 🚧 **Under construction.** The SteamyPlayer firmware and this manual are still being developed. Features, screens and instructions may change, and new sections will be added as features are finished and tested.
+> 🧪 **Field testing.** The SteamyPlayer ESP is currently in field testing and is not yet on general sale. This manual describes the current test firmware, so features, screens and instructions may change before release.
 
 ## Contents
 - [In the box and what you need](#in-the-box-and-what-you-need)
