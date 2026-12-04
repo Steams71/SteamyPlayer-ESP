@@ -15,6 +15,7 @@ The Virtual DataDeck for real 8 bit Retro systems
   - [Saving from the computer](#saving-from-the-computer)
   - [Jukebox](#jukebox)
   - [File list](#file-list)
+  - [Text viewer](#text-viewer)
   - [Options menu](#options-menu)
   - [Tools menu](#tools-menu)
   - [File manager](#file-manager)
@@ -392,7 +393,20 @@ A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songle
 - Browse folders on the SD card.
 - **Search** by the start of the file name.
 - Sort order: FAT (card order), Alphabetical, Numeric or by Type.
-- .TXT files open in a built-in text viewer.
+- .TXT files open in the built-in [text viewer](#text-viewer).
+
+### Text viewer
+Any **.TXT** file on the card can be read on the player: choose it in the file browser and press the encoder. That includes the reports from **Dump Tape Info to SD**, a README on the card, or your own notes. Long lines wrap to fit the screen.
+
+| Control | What it does |
+|---|---|
+| **Turn the encoder** | Scrolls up or down a line at a time. |
+| **SD ROOT** | Next page. |
+| **OPTIONS** | Previous page. |
+| **Press the encoder** | Switches between large text (10 lines a page) and small text (17 lines a page). Your place in the file is kept. |
+| **STOP** | Closes the file and goes back to the file browser. |
+
+The footer shows which lines you're looking at, for example **Ln 11-20 / 85**. Tape Info reports open in small text, so their hex dumps line up.
 
 ### Options menu
 | Item | What it does |
@@ -641,4 +655,5 @@ If the player ever won't start after an update, contact **steamysretrolab@btinte
 - **Pictures and screens** in this manual are for illustration only and may differ from your player and its firmware.
 - **Accuracy.** Every care has been taken to make this manual accurate, but errors and omissions are excepted (E&OE), and Steamy's Retro Lab can't accept responsibility for them.
 - **Trademarks.** All product names, trademarks and registered trademarks mentioned belong to their respective owners. They're used only to identify the computers and file formats the SteamyPlayer works with, and don't imply any endorsement.
+- **Licences.** The SteamyPlayer firmware, hardware design and this manual are © 2026 Steamy's Retro Lab, all rights reserved: see [LICENSE.md](LICENSE.md). The firmware is built with open-source software, which stays under its own licences: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - **Your rights.** None of this affects your statutory rights.
