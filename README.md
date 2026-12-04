@@ -413,7 +413,6 @@ The footer shows which lines you're looking at, for example **Ln 11-20 / 85**. T
 |---|---|
 | Profile | Chooses the computer system. |
 | Tools › | Opens the Tools menu (below). |
-| Help › | On-screen help: Playing a File, Saving from the Computer, Navigating Menus, Updating Firmware. |
 | Jukebox › | Music player for AY and SID chiptunes in the **/Chiptunes** folder: see [Jukebox](#jukebox). |
 | Sort | FAT (Raw), Alpha, Numeric or Type. |
 | Theme | Cool (the standard black, cyan and white look), LCD, Phosphor, Amber, Spectrum, C64, CPC, Teletext, Pocket, Dark Mode, High Contrast or Synthwave. Turn the dial to preview each one, press to keep it, or press Rewind or Stop to go back to the one you had. Each theme keeps all text, meters and the STEAMYPLAYER ESP logo readable. |
