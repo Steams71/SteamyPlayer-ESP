@@ -621,11 +621,13 @@ After a successful update the file is renamed with **.done** on the end (for exa
 
 ### The firmware list
 
+Each file has a label beside it. Its colour follows the theme you've chosen.
+
 | Label | Means |
 |---|---|
-| **NEWER** (green) | A later version than the one you have. This is the normal update. |
+| **NEWER** | A later version than the one you have. This is the normal update. |
 | **SAME** | The version you already have. Installing it puts the same firmware on again, which can help if something isn't working right. |
-| **OLDER** (yellow) | An earlier version. The player warns you before it installs it. Only go back to an older version if you've been asked to, or if the newer one has a problem. |
+| **OLDER** | An earlier version. The player warns you before it installs it. Only go back to an older version if you've been asked to, or if the newer one has a problem. |
 | **?** | The version can't be read. It may not be SteamyPlayer firmware. The player warns you before it installs it. |
 
 Firmware from before version 6.40 shows its version without a date.
