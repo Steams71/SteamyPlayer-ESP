@@ -21,6 +21,7 @@ The Virtual DataDeck for real 8 bit Retro systems
 - [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier)
 - [Convert File Type](#convert-file-type)
 - [Updating the firmware](#updating-the-firmware)
+- [Notices](#notices)
 
 ---
 
@@ -305,7 +306,7 @@ The recording level is set for each system, so normally you never need to change
 - Converts tape files from one type to another on the player.
 - Built-in **Jukebox** for chiptunes: AY music (.AY, .YM, .PSG) and Commodore 64 SID music (.SID, PSID and RSID), with an equaliser and an oscilloscope, folder albums, playlists (coming soon), and Line Out to an amplifier.
 - Tape monitor speaker, so you hear the tape while it loads or saves.
-- Screensavers with music.
+- Screensavers with music (in development).
 - Colour screen with 12 themes and adjustable brightness.
 
 ### Systems supported
@@ -413,7 +414,7 @@ A .SID file doesn't say how long its tunes are. For exact lengths, copy **Songle
 | Menu Sounds | Turns the menu beeps ON or OFF. |
 | Line Out Audio | Also plays the Jukebox and screensaver music from the **EAR** socket, to use an amplifier. Needs a filter lead: see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier). The first time, it asks you to confirm. |
 | Brightness | Screen brightness, 10% to 100%. |
-| Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. |
+| Screensaver › | **Screensaver:** Starfield, Fireworks or Oscilloscope. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or My Folder. **Order** for folder music: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. **In development:** the screensavers and their settings may change before release. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
 | Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card: see [Updating the firmware](#updating-the-firmware). |
 
@@ -631,3 +632,13 @@ The player writes the new firmware into a separate area of its memory, and only 
 - If the power goes off part-way, the player simply starts with the version it had next time it's switched on. Run the update again.
 
 If the player ever won't start after an update, contact **steamysretrolab@btinternet.com** for help.
+
+---
+
+## Notices
+
+- **Changes without notice.** Steamy's Retro Lab is continually improving the SteamyPlayer. Features, specifications, firmware and this manual may be changed, added to or withdrawn at any time without prior notice.
+- **Pictures and screens** in this manual are for illustration only and may differ from your player and its firmware.
+- **Accuracy.** Every care has been taken to make this manual accurate, but errors and omissions are excepted (E&OE), and Steamy's Retro Lab can't accept responsibility for them.
+- **Trademarks.** All product names, trademarks and registered trademarks mentioned belong to their respective owners. They're used only to identify the computers and file formats the SteamyPlayer works with, and don't imply any endorsement.
+- **Your rights.** None of this affects your statutory rights.
