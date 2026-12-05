@@ -71,7 +71,15 @@ This walks you from an empty microSD card to choosing a ZX Spectrum tape to load
 2. Copy your tape files onto the card. You can use any folders you like, for example a folder called **Spectrum** with your .TAP and .TZX files in it. Folders inside folders are fine.
 3. Eject the card safely from your computer.
 
-The player makes its own folders when it needs them, such as **/Saves** for programs you save from your computer.
+**Folders the player uses.** Apart from these five, the folders on the card are yours to name and arrange as you like. The player makes these itself when it needs them, so don't rename them or keep other files in them:
+
+| Folder | What it's for |
+|---|---|
+| **/Saves** | Programs you save from your computer, and converted files. |
+| **/File_dump** | Reports from **Tools › Dump Tape Info to SD**. |
+| **/System** | Firmware updates (see [Updating the firmware](#updating-the-firmware)). |
+| **/Chiptunes** | Music for the [Jukebox](#jukebox). |
+| **/Chiptunes/Playlists** | Your Jukebox playlists. |
 
 ### 2. Connect the player to your computer
 The SteamyPlayer takes the place of a cassette recorder, so it connects the same way, socket for socket:
@@ -305,7 +313,7 @@ The recording level is set for each system, so normally you never need to change
 - Plays tape files from an SD card into the cassette port of 8-bit computers, in real time and with exact timing.
 - Records programs saved from the computer and turns them back into tape files, as decoded files (.TAP, .TZX, .CDT, .UEF, .CAS…) or as exact raw recordings (.WAV, .CSW).
 - Converts tape files from one type to another on the player.
-- Built-in **Jukebox** for chiptunes: AY music (.AY, .YM, .PSG) and Commodore 64 SID music (.SID, PSID and RSID), with an equaliser and an oscilloscope, folder albums, your own playlists, and Line Out to an amplifier.
+- Built-in **Jukebox** for chiptunes from all three classic 8-bit sound chips: AY music (.AY, .YM, .PSG), Commodore 64 SID music (.SID, PSID and RSID) and Atari 8-bit POKEY music (.SAP), with an equaliser and an oscilloscope, folder albums, your own playlists, and Line Out to an amplifier.
 - Tape monitor speaker, so you hear the tape while it loads or saves.
 - Screensavers with music (in development).
 - Colour screen with 12 themes and adjustable brightness.
@@ -362,11 +370,13 @@ See [Saving a file](#saving-a-file): setting up the leads, recording, the SAVE A
 **Options › Jukebox** is a music player for 8-bit chiptunes. It plays:
 - **AY music** (.AY, .YM, .PSG): the sound chip of the ZX Spectrum 128, Amstrad CPC, MSX and Atari ST.
 - **Commodore 64 SID music** (.SID): both kinds of file, **PSID** and **RSID**, including tunes with speech and samples (like *Ghostbusters*). The player runs the tune's own C64 code and plays it through its own model of the SID chip, as a 6581 or 8580 with PAL or NTSC timing, whichever the file asks for.
+- **Atari 8-bit POKEY music** (.SAP): every kind of SAP file in general use, including tunes with speech and samples. The player runs the tune's own Atari code and plays it through its own model of the POKEY chip. See [Atari POKEY music](#atari-pokey-music-sap) below.
 
 **Where the music goes**
-- Put your tunes in the **/Chiptunes** folder on the SD card: AY tunes in **/Chiptunes/AY**, SID tunes in **/Chiptunes/SID**. You can make folders inside those, as many levels deep as you like. The folders are made the first time you open the Jukebox.
+- Put your tunes anywhere inside the **/Chiptunes** folder on the SD card. The first time you open the Jukebox it makes **/Chiptunes/AY**, **/Chiptunes/SID** and **/Chiptunes/POKEY** for you, but these are only suggestions: name and arrange your folders however you like, as many levels deep as you like. Each tune plays with the right chip from its file type, wherever it is.
+- Two places are fixed: your playlists live in **/Chiptunes/Playlists**, and the SID song length list must be in **/Chiptunes/SID** (see [SID song lengths](#sid-song-lengths)).
 - Each folder plays like an album: next, previous and shuffle stay inside the folder the tune came from.
-- **Playlists**: build your own lists on the player, mixing AY and SID tunes from any folders. See [Playlists](#playlists) below.
+- **Playlists**: build your own lists on the player, mixing AY, SID and POKEY tunes from any folders. See [Playlists](#playlists) below.
 
 **File list**
 - **Turn** the encoder to choose; **press** to open a folder or play a tune.
@@ -425,6 +435,20 @@ A .SID file doesn't say how long its tunes are: on a real C64 the music just kee
 
 The list only matches the SID files exactly as they are in HVSC. A tune from somewhere else, or one that has been changed, plays as an unlisted tune.
 
+#### Atari POKEY music (.SAP)
+The POKEY was the sound chip of the Atari 400, 800, XL and XE computers. A .SAP file holds a tune's own Atari code and data; the player runs it on its own model of the Atari's processor and POKEY chip, much as it does for SID tunes.
+
+**Where to get tunes.** The Atari SAP Music Archive (ASMA, [asma.atari.org](https://asma.atari.org/)) is a large, free collection of Atari music. It isn't supplied with the SteamyPlayer: download it yourself and copy the tunes you want into **/Chiptunes/POKEY** (or any folder inside /Chiptunes).
+
+**Lengths are built in.** SAP files say how long each tune is, so the time and progress bar work straight away, with no extra list to copy. A tune with no length plays until it goes quiet, or for 6 minutes at most.
+
+**What's shown.** The info line shows **POKEY**, the tune number, **PAL** or **NTSC**, **STEREO** for tunes written for two POKEYs, and the composer when the file names one. The oscilloscope shows the POKEY's four channels, **P1** to **P4**.
+
+**Good to know**
+- Stereo tunes play in mono, both POKEYs mixed together.
+- Tunes with speech or samples (for example *Ghostbusters*) keep the Atari's processor busy all the time. The player runs it on its second core, so the screen stays responsive. The **CPU a/b%** reading shows how busy the sound (a) and the Atari processor (b) are.
+- Not supported: the rare "type R" SAP files, which hold raw POKEY recordings instead of a program.
+
 #### Good to know
 - The music plays through the player's speaker. With **Tools › Line Out Audio** it also plays from **EAR** to an amplifier; see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier).
 - While a SID plays, the screen shows **CPU a/b% xN**: how busy the player is making the sound (a) and running the C64 code (b), and how finely it's working (x2 to x8). It adjusts itself; if it ever can't keep up, the reading turns yellow.
@@ -454,7 +478,7 @@ The footer shows which lines you're looking at, for example **Ln 11-20 / 85**. T
 |---|---|
 | Profile | Chooses the computer system. |
 | Tools › | Opens the Tools menu (below). |
-| Jukebox › | Music player for AY and SID chiptunes in the **/Chiptunes** folder: see [Jukebox](#jukebox). |
+| Jukebox › | Music player for AY, SID and POKEY chiptunes in the **/Chiptunes** folder: see [Jukebox](#jukebox). |
 | Sort | FAT (Raw), Alpha, Numeric or Type. |
 | Theme | Cool (the standard black, cyan and white look), LCD, Phosphor, Amber, Spectrum, C64, CPC, Teletext, Pocket, Dark Mode, High Contrast or Synthwave. Turn the dial to preview each one, press to keep it, or press Rewind or Stop to go back to the one you had. Each theme keeps all text, meters and the STEAMYPLAYER ESP logo readable. |
 | About | Firmware version, hardware (CPU, flash and memory) and memory in use. |
