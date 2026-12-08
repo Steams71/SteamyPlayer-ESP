@@ -164,7 +164,7 @@ Press **SD ROOT** to step through the four screens. Every screen has the same fo
 | **1. VU meter** | A needle meter (marked SIGNAL) that follows the tape signal going to the computer, with the file name and the play / pause symbol. The needle swings with the length of the pulses being sent: steady and high on a lead-in tone, flickering through the data, and down to zero in the gaps between blocks. You can watch the shape of the tape as it loads. |
 | **2. Oscilloscope** | The tape signal drawn live as it plays, like a real oscilloscope, with its frequency (Hz) and its level in volts. |
 | **3. Block list and live hex dump** | The blocks on the tape (header, data and so on) with the one playing highlighted, and the bytes being sent, shown in hex as they go. |
-| **4. Digital dashboard** | A 4-digit tape counter, the time remaining as a large clock, the output volume as a bar, and a progress bar. The footer shows the block number here (Block 3/12). |
+| **4. Digital dashboard** | A 4-digit tape counter, the time remaining as a large clock, the timing check (see [If a tape won't load](#if-a-tape-wont-load)), the output volume as a bar, and a progress bar. The footer shows the block number here (Block 3/12). |
 
 **WAV files have their own screen**, made for recordings: a VU meter (marked WAV), the **GAIN** (how much the recording is boosted) and the **VOL** (output volume) as bars, whether it's playing or paused, the phase, the time, the file size and a progress bar.
 
@@ -204,6 +204,34 @@ With **Tools › Tape Monitor** switched **ON**, the player's speaker plays the 
   - Press **STOP** once to go back to the file browser.
   - Or press the **encoder** to rewind to the start, paused, ready to load it again.
 - **To stop part-way**, hold **STOP** for a second. Playback stops and you're back in the file browser, in the same folder, ready to choose another file.
+
+### If a tape won't load
+Most loading problems come down to one of a few things. Work through them in this order:
+
+1. **The system.** Check the right system is selected in **Options › Profile**, especially for a .WAV or .CSW, which never switch by themselves (see [Choose the system](#5-choose-the-system-the-profile)).
+2. **The lead.** Make sure it's in **EAR** on both the player and the computer, pushed fully home. A worn lead or socket is a common cause of loads that come and go.
+3. **The phase.** Hold **OPTIONS** for about a second to swap between INVERTED and NORMAL, rewind to the start and try again (see [Phase](#phase-normal-or-inverted)).
+4. **The volume.** Turn the encoder to raise or lower the level a little and try again (see [Volume](#volume)). Some computers, and some fast loaders, like it a bit louder or quieter than the system's own level.
+
+**The timing check**
+
+The player sends every pulse of the tape at an exact time, and it keeps a check on how well it managed this. The results are on the **digital dashboard**, the 4th player screen (press **SD ROOT** to get there). They're cleared each time a tape starts from the beginning, and cover the whole load.
+
+| Reading | What it means |
+|---|---|
+| **LATE** *n* us @ *p*% | The latest any pulse went out, in microseconds (us), and how far through the tape that was. |
+| **HELD** *n* us @ *p*% | The longest the player's timing was held up by anything else it was doing, and where. |
+| **>20us** *n* | How many pulses went out more than 20 microseconds late. |
+| **DRY** *n* | How many times the player's pulse buffer ran empty. Each one leaves a short gap in the signal. |
+| **RS** *n* | How many times the timing fell so far behind (over 0.2 ms) that it had to start again from the current moment. Each one is also a gap. |
+
+The readings are **green** when all is well and turn **red** if anything went wrong.
+
+A good load reads something like **LATE 9us**, **HELD 14us**, with **>20us**, **DRY** and **RS** all at **0**. A few microseconds is nothing to a computer: even the fastest loaders allow for far more.
+
+**What it tells you**
+- **All green, but the load still failed:** the player sent the tape exactly as it is in the file. Look at the system, the lead, the phase and the volume (above), or try another copy of the file, since some tape images are faulty.
+- **Red:** the player's own timing slipped during the load, and the % shows where. Try the load again. If it keeps happening, please send a photo of the dashboard, with the file's name and the firmware version from **Options › About**, to **steamysretrolab@btinternet.com**.
 
 ### ZX Spectrum memory snapshots
 Emulators can save a **snapshot**: a copy of the Spectrum's whole memory and processor at one moment, such as part-way through a game. The SteamyPlayer can load a snapshot into a **real Spectrum** through the cassette port, and the Spectrum carries on from exactly where the snapshot was taken.
@@ -360,7 +388,7 @@ The recording level is set for each system, so normally you never need to change
 | WAV, CSW | **Never switch.** These are raw recordings, so they could come from any machine and play with the system you have selected. A WAV starts at that system's WAV level. |
 
 ### Playing a tape
-See [Playing a file](#playing-a-file): the player screens, rewind and fast forward, phase, volume and the tape monitor.
+See [Playing a file](#playing-a-file): the player screens, rewind and fast forward, phase, volume, the tape monitor, and what to check [if a tape won't load](#if-a-tape-wont-load).
 
 ### Saving from the computer
 See [Saving a file](#saving-a-file): setting up the leads, recording, the SAVE AS screen and choosing a file type.
