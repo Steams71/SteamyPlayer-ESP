@@ -168,7 +168,7 @@ Press **SD ROOT** to step through the four screens. Every screen has the same fo
 
 **WAV files have their own screen**, made for recordings: a VU meter (marked WAV), the **GAIN** (how much the recording is boosted) and the **VOL** (output volume) as bars, whether it's playing or paused, the phase, the time, the file size and a progress bar.
 
-The WAV VU meter works differently from the one for tape files. A WAV is a sound recording, not a list of pulses, so the needle simply moves while the recording plays and drops to zero when it's paused. It shows the recording is playing; it doesn't follow its blocks or measure its level. To judge the level, use the **GAIN** and **VOL** bars.
+The WAV VU meter works differently from the one for tape files. A WAV is a sound recording, not a list of pulses, so the needle shows how loud the recording is as it plays, after the **GAIN** is applied, and drops to zero when it's paused. If it sits hard against the top on the loud parts, the gain is high enough that the peaks are being clipped; if a computer won't load a quiet recording, raise the gain until the needle swings well up the scale.
 
 ### Controls while a tape is loaded
 | Control | What it does |
@@ -515,7 +515,7 @@ The footer shows which lines you're looking at, for example **Ln 11-20 / 85**. T
 | Jukebox › | Music player for AY, SID and POKEY chiptunes in the **/Chiptunes** folder: see [Jukebox](#jukebox). |
 | Sort | FAT (Raw), Alpha, Numeric or Type. |
 | Theme | Cool (the standard black, cyan and white look), LCD, Phosphor, Amber, Spectrum, C64, CPC, Teletext, Pocket, Dark Mode, High Contrast or Synthwave. Turn the dial to preview each one, press to keep it, or press Rewind or Stop to go back to the one you had. Each theme keeps all text, meters and the STEAMYPLAYER ESP logo readable. |
-| About | Firmware version, hardware (CPU, flash and memory) and memory in use. |
+| About | Firmware version, hardware (CPU, flash and memory), memory in use, and where to find the licences. |
 
 ### Tools menu
 | Item | What it does |
