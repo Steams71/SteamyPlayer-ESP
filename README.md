@@ -17,6 +17,7 @@ The Virtual DataDeck for real 8 bit Retro systems
   - [File list](#file-list)
   - [Text viewer](#text-viewer)
   - [Options menu](#options-menu)
+  - [The Profile page](#the-profile-page)
   - [Tools menu](#tools-menu)
   - [File manager](#file-manager)
 - [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier)
@@ -77,7 +78,7 @@ This walks you from an empty microSD card to choosing a ZX Spectrum tape to load
 |---|---|
 | **/Saves** | Programs you save from your computer, and converted files. |
 | **/File_dump** | Reports from **Tools › Dump Tape Info to SD**. |
-| **/System** | Firmware updates (see [Updating the firmware](#updating-the-firmware)). |
+| **/System** | Firmware updates (see [Updating the firmware](#updating-the-firmware)), and **levels.txt**, the levels you keep for single files (see [Keeping a level](#keeping-a-level)). |
 | **/Chiptunes** | Music for the [Jukebox](#jukebox). |
 | **/Chiptunes/Playlists** | Your Jukebox playlists. |
 
@@ -134,13 +135,13 @@ The **profile** tells the player which computer it's talking to: how loud to pla
 **Raw recordings never switch.** A **.WAV** or **.CSW** is just a recording of the sound, so it could come from any computer. It plays with whichever system is selected, so choose the right one yourself **before** loading it. (A ZX81 .TZX is the other exception: select ZX80 / ZX81 first.)
 
 To choose the system yourself:
-1. In the file browser, press **OPTIONS**. The Options menu opens with **Profile** at the top, showing the system in use.
-2. With **Profile** highlighted, press the encoder.
-3. Turn the encoder until it shows **ZX Spectrum**.
+1. In the file browser, press **OPTIONS**. The Options menu opens with **PROFILE** at the top, showing the system in use.
+2. With **PROFILE** highlighted, press the encoder. The **Profile** page opens, ready to change the system.
+3. Turn the encoder until it shows **ZX Spectrum**. The page shows its badge, its levels and the file types it loads and saves.
 4. Press the encoder to confirm. The system's name and badge show with **ACTIVE**, and the player sets that system's volume and recording level.
-5. Press **STOP** (or **REWIND**) to go back to the file browser.
+5. Press **STOP** (or **REWIND**) to go back to Options, and again for the file browser.
 
-While you're choosing, **STOP** or **REWIND** cancels and keeps the system you had. The player remembers your choice when it's switched off.
+While you're choosing, **STOP** or **REWIND** cancels, keeps the system you had and goes straight back to Options. The player remembers your choice when it's switched off. For everything else on the Profile page, see [The Profile page](#the-profile-page).
 
 ---
 
@@ -179,6 +180,7 @@ The WAV VU meter works differently from the one for tape files. A WAV is a sound
 | **OPTIONS** | Forward to the next block. On a WAV: forward 10 seconds. |
 | **Hold OPTIONS (about 1 s)** | Swaps the signal's phase (see below). |
 | **SAVE** | Zeroes the tape counter at this point, like the counter button on a real deck. On a WAV it changes the gain instead (see Volume). |
+| **Hold SAVE (1 s)** | Keeps the level playing now, for this file or for the whole system (see [Keeping a level](#keeping-a-level)). |
 | **SD ROOT** | Next screen. |
 | **Hold STOP (1 s)** | Stops and goes back to the file browser. |
 
@@ -190,9 +192,32 @@ Some computers load better with the tape signal the other way up. The player sta
 ### Volume
 The level going to the computer is set **digitally** for each system. Every system has its own level, chosen for reliable loading, and the player sets it each time you load a file, so normally you never need to touch it.
 
-If a computer still won't load, for example one that's a bit deaf (a worn or noisy cassette input), **turn the encoder** to raise or lower the level, from 0 to 128. The dashboard and the WAV screen show it as a bar. Your change lasts for this tape; the next file you load starts at the system's level again.
+If a computer still won't load, for example one that's a bit deaf (a worn or noisy cassette input), **turn the encoder** to raise or lower the level, from 0 to 128. The dashboard and the WAV screen show it as a bar. On its own, your change lasts for this tape: the next file you load starts at its usual level again. To keep it, see below.
 
-**For WAV files**, press **SAVE** to raise the recording's gain a step at a time (it goes round from the highest back to the lowest). Hold **SAVE** for about a second to go back to the system's own WAV gain.
+**For WAV files**, press **SAVE** to raise the recording's gain a step at a time (it goes round from the highest back to the lowest).
+
+#### Keeping a level
+Once you've found the level that loads, you can keep it, either for **this file only** or for **every file of that system**. This is handy for a machine that needs a different level from the standard one, or for a WAV recording that's quieter or louder than most.
+
+1. While the file is loaded (playing or paused), set the level that works: turn the encoder, and for a WAV, press **SAVE** for the gain.
+2. **Hold SAVE** for about a second. A box opens, **KEEP THIS LEVEL?**, showing the level now. The tape carries on playing behind it.
+3. Turn the encoder to choose, and press it to keep:
+   - **This file only:** the file always loads at this level from now on, wherever it is on the card.
+   - **All *(system)* files:** this becomes the system's own level, for every file of that system.
+   - **Back to the system level:** only shown when this file already has its own level. It goes back to playing at the system's level.
+
+   **STOP** or **REWIND** closes the box without changing anything.
+4. A message confirms it for a couple of seconds, **NEW LEVEL SAVED**, then the player screen comes back.
+
+For a tape file the player keeps the output volume. For a WAV it keeps the volume and the gain together.
+
+**Which level a file plays at:** its own level if it has one, otherwise the system's level (yours, if you've kept one), otherwise the player's standard level for that system. When a file with its own level loads, a message says so for a couple of seconds.
+
+**Where they're kept:**
+- A system's level is kept in the player, so it stays when you swap cards.
+- A file's level is kept on the card, in **/System/levels.txt**. The player knows the file by its name and size, so it keeps its level if you move or copy it to another folder. It stays with that card. If you edit the file so its size changes, it plays at the system's level again.
+
+To see or reset the levels, use [The Profile page](#the-profile-page).
 
 ### Hearing the tape
 With **Tools › Tape Monitor** switched **ON**, the player's speaker plays the tape as it loads, so you hear the familiar screeches and pulses just like a real cassette.
@@ -211,7 +236,7 @@ Most loading problems come down to one of a few things. Work through them in thi
 1. **The system.** Check the right system is selected in **Options › Profile**, especially for a .WAV or .CSW, which never switch by themselves (see [Choose the system](#5-choose-the-system-the-profile)).
 2. **The lead.** Make sure it's in **EAR** on both the player and the computer, pushed fully home. A worn lead or socket is a common cause of loads that come and go.
 3. **The phase.** Hold **OPTIONS** for about a second to swap between INVERTED and NORMAL, rewind to the start and try again (see [Phase](#phase-normal-or-inverted)).
-4. **The volume.** Turn the encoder to raise or lower the level a little and try again (see [Volume](#volume)). Some computers, and some fast loaders, like it a bit louder or quieter than the system's own level.
+4. **The volume.** Turn the encoder to raise or lower the level a little and try again (see [Volume](#volume)). Some computers, and some fast loaders, like it a bit louder or quieter than the system's own level. Once it loads, hold **SAVE** to keep that level for the file or the system (see [Keeping a level](#keeping-a-level)).
 
 **The timing check**
 
@@ -342,6 +367,7 @@ The recording level is set for each system, so normally you never need to change
 - Records programs saved from the computer and turns them back into tape files, as decoded files (.TAP, .TZX, .CDT, .UEF, .CAS…) or as exact raw recordings (.WAV, .CSW).
 - Converts tape files from one type to another on the player.
 - Built-in **Jukebox** for chiptunes from all three classic 8-bit sound chips: AY music (.AY, .YM, .PSG), Commodore 64 SID music (.SID, PSID and RSID) and Atari 8-bit POKEY music (.SAP), with an equaliser and an oscilloscope, folder albums, your own playlists, and Line Out to an amplifier.
+- Keep your own output level for a whole system or for a single file: handy for fussy machines and quiet recordings.
 - Tape monitor speaker, so you hear the tape while it loads or saves.
 - Screensavers with music: Starfield, Floydian, Oscilloscope and Equaliser, or all of them in turn, plus Dim to turn the screen off while the music plays.
 - Colour screen with 12 themes and adjustable brightness.
@@ -365,7 +391,7 @@ The recording level is set for each system, so normally you never need to change
 
 > 💡 **More systems on the way.** My aim is to bring as many tape-based computers to the SteamyPlayer as I can. New systems arrive as firmware updates (see [Updating the firmware](#updating-the-firmware)). Is there a machine you'd like to see supported? Get in touch at **steamysretrolab@btinternet.com**.
 
-- Choose the system in **Options › Profile**. Each system has its own output volume, recording level and WAV level, set for reliable loading.
+- Choose the system in **Options › Profile**. Each system has its own output volume, recording level and WAV level, set for reliable loading. You can keep your own levels for a system or for single files: see [Keeping a level](#keeping-a-level).
 - **Automatic system detection:** when you load a native tape file, the player checks which system it belongs to and switches to that profile for you. It shows the new system on screen for a moment, and keeps that system selected afterwards. See the next section for how each file type is recognised.
 - **Snapshots** (.Z80, .SZX and .SNA) from emulators load into a real Spectrum, 48K and 128K: see [ZX Spectrum memory snapshots](#zx-spectrum-memory-snapshots).
 - **WAV files** play on any system.
@@ -490,7 +516,7 @@ The POKEY was the sound chip of the Atari 400, 800, XL and XE computers. A .SAP 
 ### File list
 - Browse folders on the SD card.
 - **Search** by the start of the file name.
-- Sort order: FAT (card order), Alphabetical, Numeric or by Type.
+- Sort order (**Tools › Sort**): FAT (card order), Alphabetical, Numeric or by Type.
 - .TXT files open in the built-in [text viewer](#text-viewer).
 - Chiptunes (.AY, .YM, .PSG, .SID, .SAP) open in the [Jukebox](#jukebox) player.
 
@@ -510,12 +536,28 @@ The footer shows which lines you're looking at, for example **Ln 11-20 / 85**. T
 ### Options menu
 | Item | What it does |
 |---|---|
-| Profile | Chooses the computer system. |
-| Tools › | Opens the Tools menu (below). |
-| Jukebox › | Music player for AY, SID and POKEY chiptunes in the **/Chiptunes** folder: see [Jukebox](#jukebox). |
-| Sort | FAT (Raw), Alpha, Numeric or Type. |
+| PROFILE › | Opens the Profile page, ready to change the system: see [The Profile page](#the-profile-page). |
+| TOOLS › | Opens the Tools menu (below). |
+| JUKEBOX › | Music player for AY, SID and POKEY chiptunes in the **/Chiptunes** folder: see [Jukebox](#jukebox). |
+| SCREENSAVER › | **Screensaver:** Starfield, Floydian, Oscilloscope, Equaliser, Dim or All. **Starfield** is a flight through space: drifting stars and nebulae, passing planets and suns, and the odd jump to hyperspace. **Floydian** is a psychedelic, full-colour plasma that pulses, ripples and morphs. Both move in time with the screensaver music (with Music OFF they carry on by themselves). **Equaliser** is the Jukebox's equaliser, nearly full screen. **Dim** turns the screen off while the music plays, and back on when you wake it. **All** shows Starfield, Floydian, Oscilloscope and Equaliser in turn, changing at the time set in **Change every** (30 seconds to 30 minutes). **Photosensitivity:** the screensavers contain moving patterns and gradual changes of brightness and colour, but no rapid flashing. If you have photosensitive epilepsy, or are sensitive to moving patterns, choose the Oscilloscope or set **Start after** to OFF. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade AY, Arcade SID, Arcade POKEY, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or Playlist. **Arcade** comes in three versions, one for each sound chip: the same tune arranged for the AY (Spectrum, Amstrad), the SID (Commodore 64) with its filter bass and pulse-width lead, and the POKEY (Atari 8-bit) with its buzzing bass. **All** plays the five built-in tunes in turn. To choose **My Tune** or **Playlist**, hold RECORD for 2 s on a tune or a playlist in the [Jukebox](#jukebox). When you choose Chiptunes or Playlist, the player asks for the play order: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. **While it shows:** turn the encoder to skip to the next or previous track (with All, Chiptunes or a Playlist). Each track's name shows along the bottom for a few seconds as it starts. **Press** the encoder to pause: the music and the picture stop, and the file's name stays along the bottom; press again to carry on. **SD ROOT** changes to the next screensaver and the music carries on; the new one becomes your choice (with All, it moves on and restarts the Change every time; from Dim, it turns the screen back on with the next one). **STOP**, **REWIND** or **OPTIONS** leaves the screensaver. **In development:** the screensavers and their settings may change before release. |
 | Theme | Cool (the standard black, cyan and white look), LCD, Phosphor, Amber, Spectrum, C64, CPC, Teletext, Pocket, Dark Mode, High Contrast or Synthwave. Turn the dial to preview each one, press to keep it, or press Rewind or Stop to go back to the one you had. Each theme keeps all text, meters and the STEAMYPLAYER ESP logo readable. |
 | About | Firmware version, hardware (CPU, flash and memory), memory in use, and where to find the licences. |
+
+### The Profile page
+**Options › PROFILE** opens the Profile page for the system in use, with its badge on the right.
+
+| Row | What it shows or does |
+|---|---|
+| **System** | The system in use. The page opens ready to change it: turn the encoder to choose, press to keep (its name and badge show with **ACTIVE**). **STOP** or **REWIND** keeps the one you had and goes back to Options. To change it again later, press on System. |
+| **Tape volume** | The output volume tape files of this system start at (0 to 128). |
+| **WAV volume** | The output volume WAV files start at with this system selected (0 to 128). |
+| **WAV gain** | How much WAV recordings are boosted (0.4 to 3.0). |
+| **Reset to default** | Only shown when you've kept your own level for this system. Puts its tape volume, WAV volume and WAV gain back to the player's standard levels. |
+| **Reset file levels (*n* files)** | Only shown when files of this system have their own level. Puts all of them back to the system's level. |
+
+A level you've kept shows in **yellow**, so you can see at a glance where it differs from the standard. The levels are set while a file plays, not here: see [Keeping a level](#keeping-a-level). With System kept, the encoder moves between System and the Reset rows.
+
+Under the rows, the page lists the file types the system **loads** and **saves**. Every system can also save a raw **CSW** or **WAV** recording. The Atari Supercharger is load only, so it shows **Saves: none (load only)**, and **Tape copy: CSW WAV** for copying an original tape into the player.
 
 ### Tools menu
 | Item | What it does |
@@ -526,9 +568,9 @@ The footer shows which lines you're looking at, for example **Ln 11-20 / 85**. T
 | Menu Sounds | Turns the menu beeps ON or OFF. |
 | Line Out Audio | Also plays the Jukebox and screensaver music from the **EAR** socket, to use an amplifier. Needs a filter lead: see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier). The first time, it asks you to confirm. |
 | Brightness | Screen brightness, 10% to 100%. |
-| Screensaver › | **Screensaver:** Starfield, Floydian, Oscilloscope, Equaliser, Dim or All. **Starfield** is a flight through space: drifting stars and nebulae, passing planets and suns, and the odd jump to hyperspace. **Floydian** is a psychedelic, full-colour plasma that pulses, ripples and morphs. Both move in time with the screensaver music (with Music OFF they carry on by themselves). **Equaliser** is the Jukebox's equaliser, nearly full screen. **Dim** turns the screen off while the music plays, and back on when you wake it. **All** shows Starfield, Floydian, Oscilloscope and Equaliser in turn, changing at the time set in **Change every** (30 seconds to 30 minutes). **Photosensitivity:** the screensavers contain moving patterns and gradual changes of brightness and colour, but no rapid flashing. If you have photosensitive epilepsy, or are sensitive to moving patterns, choose the Oscilloscope or set **Start after** to OFF. **Start after:** OFF, NOW, or 5 to 30 minutes. **Music:** OFF, Theremin, Arcade AY, Arcade SID, Arcade POKEY, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or Playlist. **Arcade** comes in three versions, one for each sound chip: the same tune arranged for the AY (Spectrum, Amstrad), the SID (Commodore 64) with its filter bass and pulse-width lead, and the POKEY (Atari 8-bit) with its buzzing bass. **All** plays the five built-in tunes in turn. To choose **My Tune** or **Playlist**, hold RECORD for 2 s on a tune or a playlist in the [Jukebox](#jukebox). When you choose Chiptunes or Playlist, the player asks for the play order: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. **While it shows:** turn the encoder to skip to the next or previous track (with All, Chiptunes or a Playlist). Each track's name shows along the bottom for a few seconds as it starts. **Press** the encoder to pause: the music and the picture stop, and the file's name stays along the bottom; press again to carry on. **SD ROOT** changes to the next screensaver and the music carries on; the new one becomes your choice (with All, it moves on and restarts the Change every time; from Dim, it turns the screen back on with the next one). **STOP**, **REWIND** or **OPTIONS** leaves the screensaver. **In development:** the screensavers and their settings may change before release. |
+| Sort | The order of the file browser: FAT (Raw, the card's own order), Alpha, Numeric or Type. Press, turn to choose, press to keep. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
-| Update Firmware | Installs new firmware from a .bin file in the **/System** folder on the SD card: see [Updating the firmware](#updating-the-firmware). |
+| UPDATE FIRMWARE | Installs new firmware from a .bin file in the **/System** folder on the SD card: see [Updating the firmware](#updating-the-firmware). |
 
 ### File manager
 **Tools › File Manager** lets you look after the files on the card from the player itself, without taking the card out.
@@ -708,7 +750,7 @@ A new firmware comes as two files with the same name:
 ### Installing an update
 1. **Copy both files into the `/System` folder** on the microSD card. If the card has no `/System` folder, make one, at the top level of the card.
 2. Put the card in the player and power it from the USB lead.
-3. Go to **Options › Tools › Update Firmware**. The player reads the folder and lists every firmware file in it, newest first.
+3. Go to **Options › Tools › UPDATE FIRMWARE**. The player reads the folder and lists every firmware file in it, newest first.
 4. **Choose the file:** turn the encoder to highlight it, then press the encoder.
 5. **The player checks the file** before it changes anything: a tick appears as each check passes. **STOP** cancels.
 6. **Check the details:** the screen shows your version and the new one, for example **v6.38 → v6.40**. Press **OPTIONS** to read what's new (STOP to go back).
