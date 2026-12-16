@@ -566,7 +566,7 @@ Under the rows, the page lists the file types the system **loads** and **saves**
 | Dump Tape Info to SD | Reads a tape file and saves a text (.TXT) file about it in the **/File_dump** folder: a summary (size, system, number of blocks, length), a list of all its blocks, and a complete hex dump of the file. You can read it on the player in the text viewer, or on a computer. Choose several files in a row; STOP finishes. (Not for .WAV files.) |
 | Tape Monitor | Turns the tape monitor speaker ON or OFF for loading and saving. |
 | Menu Sounds | Turns the menu beeps ON or OFF. |
-| Line Out Audio | Also plays the Jukebox and screensaver music from the **EAR** socket, to use an amplifier. Needs a filter lead: see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier). The first time, it asks you to confirm. |
+| Line Out Audio | OFF, or the Line Out volume (10% to 100%). Also plays the Jukebox and screensaver music from the **EAR** socket, to use an amplifier. Press, turn to set (a tune plays so you can hear it), press to keep. Needs a filter lead: see [Connecting the SteamyPlayer to an Amplifier](#connecting-the-steamyplayer-to-an-amplifier). The first time, it asks you to confirm. |
 | Brightness | Screen brightness, 10% to 100%. |
 | Sort | The order of the file browser: FAT (Raw, the card's own order), Alpha, Numeric or Type. Press, turn to choose, press to keep. |
 | Clear Buffers | Frees the player's memory; shows how much is in use. |
@@ -625,17 +625,24 @@ With **Tools › Line Out Audio** switched on, the Jukebox and the screensaver m
 > The EAR socket is made for computers. The music leaves it as a very fast on-off signal, switching 125,000 times a second (125 kHz). That's far too high to hear, but it's strong. Computers ignore it; an amplifier may not. Fed straight into an amp it can overload the input, make the amp unstable or overheat the tweeters. A filter lead removes the 125 kHz signal and lets the music through untouched.
 > The first time you switch Line Out Audio on, the player shows this warning and asks you to confirm.
 
-### Switching it on
+### Switching it on and setting the volume
 
-1. Go to **Options › Tools › Line Out Audio** and press the dial.
-2. The first time, read the warning and press the dial to confirm (**STOP** cancels). It then shows **ON**. Press the dial again to switch it **OFF**.
-3. Plug the filter lead into **EAR** on the SteamyPlayer and into an **AUX**, **LINE**, **CD** or **TAPE** input on the amplifier. Don't use a **PHONO** (turntable) or **MIC** input; those are far too sensitive.
-4. Turn the amplifier's volume down, start a tune in the Jukebox (**LINE OUT** shows in green under the play mode), then turn it up.
+1. Plug the filter lead into **EAR** on the SteamyPlayer and into an **AUX**, **LINE**, **CD** or **TAPE** input on the amplifier. Don't use a **PHONO** (turntable) or **MIC** input; those are far too sensitive. Turn the amplifier's volume down.
+2. Go to **Options › Tools › Line Out Audio** and press the dial. The first time, read the warning and press the dial to confirm (**STOP** cancels).
+3. The setting turns yellow and the **Arcade** tune starts playing, so you can hear the level on your amplifier. Turn the dial to set the Line Out volume, from **10%** to **100%** in steps of 10%. Turn it below 10% for **OFF**.
+4. Press the dial to keep it. The tune stops. (**REWIND** or **STOP** puts back what you had.)
+5. Start a tune in the Jukebox (**LINE OUT** shows in green under the play mode) and set the amplifier's volume as you like.
+
+New players start at **80%**.
+
+> 💡 **If it sounds distorted or crackly on loud passages**, the amplifier's input is being overdriven: turn the Line Out volume down a step or two, and turn the amplifier up instead.
+
+To switch Line Out off, press **Line Out Audio** and turn the dial down to **OFF**.
 
 Good to know:
 - The SteamyPlayer's speaker keeps playing. Turn it down with its volume wheel if you only want the amplifier.
-- Line Out only affects the Jukebox and screensaver music. Tapes play exactly as before, at their normal level.
-- The level is about the same as a CD player (roughly 0.5 to 1 V on loud passages).
+- Line Out only plays the Jukebox and screensaver music. It's never on while a tape is loading or saving: before every tape plays, the EAR socket goes back to that system's own tape level, and the screensaver never starts while a tape is playing or saving. So you can leave Line Out on and still load and save as normal.
+- The music changes tracks with the dial as usual; the Line Out volume is only set in **Tools**.
 
 ### Building a Line Out filter lead
 
