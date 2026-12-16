@@ -14,6 +14,7 @@ The Virtual DataDeck for real 8 bit Retro systems
   - [Playing a tape](#playing-a-tape)
   - [Saving from the computer](#saving-from-the-computer)
   - [Jukebox](#jukebox)
+  - [Screensaver](#screensaver)
   - [File list](#file-list)
   - [Text viewer](#text-viewer)
   - [Options menu](#options-menu)
@@ -513,6 +514,51 @@ The POKEY was the sound chip of the Atari 400, 800, XL and XE computers. A .SAP 
 - While a SID plays, the screen shows **CPU a/b% xN**: how busy the player is making the sound (a) and running the C64 code (b), and how finely it's working (x2 to x8). It adjusts itself; if it ever can't keep up, the reading turns yellow.
 - Not supported: SID tunes written for two or three SID chips, and RSID tunes that need C64 BASIC.
 
+### Screensaver
+
+**Options › SCREENSAVER** sets a screensaver that comes on when the player has been left alone for a while, with music if you like. A new player starts with it **OFF**. It never starts while a tape is playing or saving.
+
+| Setting | Choices |
+|---|---|
+| **Screensaver** | **OFF**, Starfield, Floydian, Oscilloscope, Equaliser, Dim or All. With OFF, the other settings are hidden until you choose one. |
+| **Start after** | **NOW** (shows it straight away, to try it), or 5 to 30 minutes. If you turn the screensaver OFF and later choose one again, the time you had comes back. |
+| **Music** | OFF, Theremin, Arcade AY, Arcade SID, Arcade POKEY, Blue Danube, All, Chiptunes, My Tune or Playlist. |
+| **Change every** | Only with **All**: how often it moves on to the next screensaver, 30 seconds to 30 minutes. |
+
+Press a setting to change it, turn the dial, and press again to keep it (**REWIND** or **STOP** cancels).
+
+**The screensavers**
+- **Starfield:** a flight through space, with drifting stars and nebulae, passing planets and suns, and the odd jump to hyperspace.
+- **Floydian:** a psychedelic, full-colour plasma that pulses, ripples and morphs.
+- **Oscilloscope:** the music drawn as live waveforms.
+- **Equaliser:** the Jukebox's equaliser, nearly full screen.
+- **Dim:** turns the screen off while the music plays, and back on when you wake it.
+- **All:** shows Starfield, Floydian, Oscilloscope and Equaliser in turn, changing at the time set in **Change every**.
+
+Starfield and Floydian move in time with the music; with Music OFF they carry on by themselves.
+
+**The music**
+- **Theremin**, **Blue Danube** and **Arcade** are built in. Arcade comes in three versions, one for each sound chip: the same tune arranged for the AY (Spectrum, Amstrad), the SID (Commodore 64) with its filter bass and pulse-width lead, and the POKEY (Atari 8-bit) with its buzzing bass.
+- **All** plays the five built-in tunes in turn.
+- **Chiptunes** plays everything in **/Chiptunes**.
+- **My Tune** and **Playlist** play a tune or a playlist you've chosen: hold **RECORD** for 2 s on it in the [Jukebox](#jukebox).
+- With Chiptunes or Playlist, the player asks for the play order: Normal or Shuffle.
+
+**While it shows**
+
+| Control | What it does |
+|---|---|
+| **Turn the encoder** | Next or previous track (with All, Chiptunes or a Playlist). Each track's name shows along the bottom for a few seconds as it starts. With a single tune there's nothing to skip to, so turning leaves the screensaver. |
+| **Press the encoder** | Pause: the music and the picture stop, and the track's name stays along the bottom. Press again to carry on. |
+| **SD ROOT** | Next screensaver; the music carries on, and the new one becomes your choice. With All it moves on and starts the Change every time again; from Dim it turns the screen back on with the next one. |
+| **STOP**, **REWIND** or **OPTIONS** | Leaves the screensaver. |
+
+With [Line Out Audio](#connecting-the-steamyplayer-to-an-amplifier) on, the screensaver music also plays through your amplifier.
+
+> ⚠️ **Photosensitivity:** the screensavers contain moving patterns and gradual changes of brightness and colour, but no rapid flashing. If you have photosensitive epilepsy, or are sensitive to moving patterns, choose the Oscilloscope or Dim, or set **Screensaver** to OFF.
+
+*In development: the screensavers and their settings may change before release.*
+
 ### File list
 - Browse folders on the SD card.
 - **Search** by the start of the file name.
@@ -539,7 +585,7 @@ The footer shows which lines you're looking at, for example **Ln 11-20 / 85**. T
 | PROFILE › | Opens the Profile page, ready to change the system: see [The Profile page](#the-profile-page). |
 | TOOLS › | Opens the Tools menu (below). |
 | JUKEBOX › | Music player for AY, SID and POKEY chiptunes in the **/Chiptunes** folder: see [Jukebox](#jukebox). |
-| SCREENSAVER › | **Screensaver:** OFF, Starfield, Floydian, Oscilloscope, Equaliser, Dim or All. **OFF** is the setting a new player starts with: no screensaver, and the other settings are hidden until you choose one. **Starfield** is a flight through space: drifting stars and nebulae, passing planets and suns, and the odd jump to hyperspace. **Floydian** is a psychedelic, full-colour plasma that pulses, ripples and morphs. Both move in time with the screensaver music (with Music OFF they carry on by themselves). **Equaliser** is the Jukebox's equaliser, nearly full screen. **Dim** turns the screen off while the music plays, and back on when you wake it. **All** shows Starfield, Floydian, Oscilloscope and Equaliser in turn, changing at the time set in **Change every** (30 seconds to 30 minutes). **Photosensitivity:** the screensavers contain moving patterns and gradual changes of brightness and colour, but no rapid flashing. If you have photosensitive epilepsy, or are sensitive to moving patterns, choose the Oscilloscope or set **Screensaver** to OFF. **Start after:** NOW, or 5 to 30 minutes. If you turn the screensaver OFF and later choose one again, the time you had comes back. **Music:** OFF, Theremin, Arcade AY, Arcade SID, Arcade POKEY, Blue Danube, All, Chiptunes (everything in /Chiptunes), My Tune or Playlist. **Arcade** comes in three versions, one for each sound chip: the same tune arranged for the AY (Spectrum, Amstrad), the SID (Commodore 64) with its filter bass and pulse-width lead, and the POKEY (Atari 8-bit) with its buzzing bass. **All** plays the five built-in tunes in turn. To choose **My Tune** or **Playlist**, hold RECORD for 2 s on a tune or a playlist in the [Jukebox](#jukebox). When you choose Chiptunes or Playlist, the player asks for the play order: Normal or Shuffle. The screensaver never starts while a tape is playing or saving. **While it shows:** turn the encoder to skip to the next or previous track (with All, Chiptunes or a Playlist). Each track's name shows along the bottom for a few seconds as it starts. **Press** the encoder to pause: the music and the picture stop, and the file's name stays along the bottom; press again to carry on. **SD ROOT** changes to the next screensaver and the music carries on; the new one becomes your choice (with All, it moves on and restarts the Change every time; from Dim, it turns the screen back on with the next one). **STOP**, **REWIND** or **OPTIONS** leaves the screensaver. **In development:** the screensavers and their settings may change before release. |
+| SCREENSAVER › | Screensavers with music, which come on when the player is left alone: see [Screensaver](#screensaver). |
 | Theme | Cool (the standard black, cyan and white look), LCD, Phosphor, Amber, Spectrum, C64, CPC, Teletext, Pocket, Dark Mode, High Contrast or Synthwave. Turn the dial to preview each one, press to keep it, or press Rewind or Stop to go back to the one you had. Each theme keeps all text, meters and the STEAMYPLAYER ESP logo readable. |
 | About | Firmware version, hardware (CPU, flash and memory), memory in use, and where to find the licences. |
 
