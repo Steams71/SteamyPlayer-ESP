@@ -362,6 +362,24 @@ Each system offers two kinds of file. For a Spectrum, that's **.TAP** and **.TZX
 ### Recording level
 The recording level is set for each system, so normally you never need to change it. If a computer's save doesn't come out right, turn the encoder on the save screen (before or while recording) to adjust the **threshold** shown on the scope. It goes back to the system's level when you load a file or change the system.
 
+### How long a save can be
+While it records, the player keeps every pulse in its memory, which has room for about 3.5 million pulses. How much program that holds depends on how many pulses each computer uses for a byte. Every save starts with all of that memory free.
+
+The figures below are **approximate**:
+
+| System | Longest save (about) |
+|---|---|
+| ZX Spectrum, Dragon / CoCo, Apple II | 200 KB (around 20 minutes of Spectrum loading) |
+| Amstrad CPC | 190 KB |
+| Oric | 130 KB |
+| BBC Micro / Electron | 115 KB |
+| MSX | 100 KB |
+| Mattel Aquarius | 80 KB |
+| ZX80 / ZX81 | 30 KB |
+| Acorn Atom (300 baud) | 30 KB |
+
+That's more than any of these computers can save in one go, apart from a fully expanded Atom saving all its memory. If a save is ever too long, the player stops recording by itself and shows **RECORDING FULL**: the end of the save is missing, but what was recorded still goes on to the SAVE AS screen.
+
 ---
 
 ## Features
@@ -796,12 +814,12 @@ The other types are decoded files. They need a standard loader that the player's
 New firmware adds features and fixes problems. The player updates itself from the SD card, and keeps all your settings.
 
 ### Which version you have
-The version is shown at the bottom right of most screens (for example **6.40**), and in **Options › About**.
+The version is shown at the bottom right of most screens (for example **7.00**), and in **Options › About**. What changed in each version is in the [changelog](CHANGELOG.md).
 
 ### What you need
 A new firmware comes as two files with the same name:
-- **The firmware**, for example `SteamyPlayer_6.40_03122026.bin`: the version (6.40) and the date it was made (03 Dec 2026) are in the name.
-- **Its release notes**, for example `SteamyPlayer_6.40_03122026.txt`: what's new. The player shows these before you install.
+- **The firmware**, for example `SteamyPlayer_7.00_19122026.bin`: the version (7.00) and the date it was made (19 Dec 2026) are in the name.
+- **Its release notes**, for example `SteamyPlayer_7.00_19122026.txt`: what's new. The player shows these before you install.
 
 ### Installing an update
 1. **Copy both files into the `/System` folder** on the microSD card. If the card has no `/System` folder, make one, at the top level of the card.
@@ -809,12 +827,12 @@ A new firmware comes as two files with the same name:
 3. Go to **Options › Tools › UPDATE FIRMWARE**. The player reads the folder and lists every firmware file in it, newest first.
 4. **Choose the file:** turn the encoder to highlight it, then press the encoder.
 5. **The player checks the file** before it changes anything: a tick appears as each check passes. **STOP** cancels.
-6. **Check the details:** the screen shows your version and the new one, for example **v6.38 → v6.40**. Press **OPTIONS** to read what's new (STOP to go back).
+6. **Check the details:** the screen shows your version and the new one, for example **v7.00 → v7.01**. Press **OPTIONS** to read what's new (STOP to go back).
 7. **Hold SAVE for 2 seconds** to install. A ring fills while you hold it; let go early and nothing happens. This stops an update starting by accident.
 8. **Wait while it installs.** The screen shows the progress. **Don't unplug the player or take the card out** until it has finished.
-9. The player shows **UPDATE COMPLETE** and restarts by itself. The file browser then shows **Now running v6.40** once: press any button.
+9. The player shows **UPDATE COMPLETE** and restarts by itself. The file browser then shows **Now running v7.01** once: press any button.
 
-After a successful update the file is renamed with **.done** on the end (for example `SteamyPlayer_6.40_03122026.bin.done`), so it isn't offered again. You can delete it from the card.
+After a successful update the file is renamed with **.done** on the end (for example `SteamyPlayer_7.01_05012027.bin.done`), so it isn't offered again. You can delete it from the card.
 
 ### The firmware list
 
