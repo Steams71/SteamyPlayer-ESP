@@ -1,9 +1,12 @@
 # SteamyPlayer-ESP
 **The Virtual Data Deck for Real 8-bit Systems**
 
+Questions? See the [FAQ](FAQ.md).
+
 > 🧪 **Field testing.** The SteamyPlayer ESP is currently in field testing and is not yet on general sale. This manual describes the current test firmware, so features, screens and instructions may change before release.
 
 ## Contents
+- [Frequently asked questions](FAQ.md)
 - [In the box and what you need](#in-the-box-and-what-you-need)
 - [The buttons](#the-buttons)
 - [Getting started](#getting-started)
