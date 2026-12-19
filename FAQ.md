@@ -88,4 +88,4 @@ No. The SteamyPlayer firmware, hardware design and manual are © Steamy's Retro 
 
 ### How do I get one?
 
-The SteamyPlayer is in field testing and not on general sale yet. To go on the waiting list, email **steamysretrolab@btinternet.com**.
+The SteamyPlayer is in field testing and is expected to go on sale in January 2027. To go on the waiting list, email **steamysretrolab@btinternet.com**.
