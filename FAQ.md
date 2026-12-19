@@ -39,7 +39,7 @@ No. Those are great players, and the SteamyPlayer plays tape files too, but it's
 
 ### Which computers does it work with?
 
-The ZX Spectrum, ZX80 / ZX81, Amstrad CPC, BBC Micro and Electron, MSX, Oric, Dragon 32/64, TRS-80 CoCo and Mattel Aquarius are tested on real machines. The Acorn Atom, Apple II and the Atari 2600 Starpath Supercharger are in testing. The [Systems supported](README.md#systems-supported) table shows what each one plays and saves.
+The ZX Spectrum, ZX80 / ZX81, Amstrad CPC, BBC Micro and Electron, MSX, Oric, Dragon 32/64, TRS-80 CoCo and Mattel Aquarius are tested on real machines. The Acorn Atom, Apple II and the Atari 2600 Starpath Supercharger are in testing. The [table of systems](README.md#systems-supported) in the manual shows what each one plays and saves.
 
 When you load a file made for one computer, the player recognises it and switches to that system by itself, with that machine's own volume level. New systems arrive as free firmware updates from the SD card.
 
@@ -47,7 +47,7 @@ When you load a file made for one computer, the player recognises it and switche
 
 It should: the Next loads from tape like any Spectrum. It hasn't been tested on a Next yet, so reports are very welcome. Two tips from Next owners:
 
-- The Next's tape input needs a louder signal than an original Spectrum. If it won't load, turn the volume up with the dial; once it loads, hold **SAVE** to keep that level (see [Keeping a level](README.md#keeping-a-level)).
+- The Next's tape input needs a louder signal than an original Spectrum. If it won't load, turn the volume up with the dial; once it loads, hold **SAVE** to [keep that level](README.md#keeping-a-level) for next time.
 - For the best compatibility, choose a 48K or 128K mode on the Next before loading.
 
 ### What about Commodore and Atari 8-bit computers?
@@ -58,7 +58,7 @@ If there's enough interest, support may be added in a firmware update. The Steam
 
 ### Can it really save from my computer?
 
-Yes. Plug the computer's MIC (cassette out) into the player's MIC socket, press SAVE on the player, then SAVE on the computer. The player reads the recording the way the computer would when loading it back, finds the program's name and checks every block. You then choose the file type: the machine's own (.TAP, .TZX, .CDT, .UEF, .CAS and so on) or a raw .CSW / .WAV copy. See [Saving a file](README.md#saving-a-file).
+Yes. Plug the computer's MIC (cassette out) into the player's MIC socket, press SAVE on the player, then SAVE on the computer. The player reads the recording the way the computer would when loading it back, finds the program's name and checks every block. You then choose the file type: the machine's own (.TAP, .TZX, .CDT, .UEF, .CAS and so on) or a raw .CSW / .WAV copy. The manual has the [full steps for saving](README.md#saving-a-file).
 
 ### Will it load turbo and protected tapes?
 
@@ -66,7 +66,7 @@ It sends every pulse of a .TZX or .CDT file at its exact length, including turbo
 
 ### Does it come with games or an SD card?
 
-No. It comes with a 3.5 mm audio lead and a USB-C lead. You'll need a microSD card formatted FAT32 (see [What you need](README.md#what-you-need)) and your own tape files. No games or ROMs are supplied.
+No. It comes with a 3.5 mm audio lead and a USB-C lead. You'll need a microSD card formatted FAT32 and your own tape files: the manual has [more on the card to use](README.md#what-you-need). No games or ROMs are supplied.
 
 ### How is it powered?
 
@@ -78,13 +78,13 @@ Only to copy files onto the microSD card. Everything else is done on the player:
 
 ### Was it made with AI?
 
-Partly, and I'm happy to say how. I designed the SteamyPlayer: the hardware, the PCB and the case, and the software too — how it loads (the whole file parsed into memory and fed to the timing core in chunks, so the SD card never gets in the way), how each system is set up, what it can do and how you use it. The firmware code was written by Claude, an AI, to my design, and it writes this manual too (I hate admin). Every feature has been tested by me on real machines, and with field testers. If something doesn't load on your machine, I'm the one who'll get it fixed.
+Partly, and I'm happy to say how. I designed the SteamyPlayer: the hardware, the PCB and the case, and the software too — how it loads (the whole file parsed into memory and fed to the timing core in chunks, so the SD card never gets in the way), how each system is set up, what it can do and how you use it. The firmware code was written by Claude, an AI, to my design, and it writes the manual and this FAQ too (I hate admin). Every feature has been tested by me on real machines, and with field testers. If something doesn't load on your machine, I'm the one who'll get it fixed.
 
 *Dave, Steamy's Retro Lab*
 
 ### Is it open source?
 
-No. The SteamyPlayer firmware, hardware design and this manual are © Steamy's Retro Lab, all rights reserved (see [LICENSE.md](LICENSE.md)). The firmware was written from published specifications and doesn't contain other players' code. It's built with some open-source libraries, which keep their own licences: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+No. The SteamyPlayer firmware, hardware design and manual are © Steamy's Retro Lab, all rights reserved (see [LICENSE.md](LICENSE.md)). The firmware was written from published specifications and doesn't contain other players' code. It's built with some open-source libraries, which keep their own licences: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ### How do I get one?
 
