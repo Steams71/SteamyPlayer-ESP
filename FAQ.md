@@ -62,7 +62,7 @@ Yes. Plug the computer's MIC (cassette out) into the player's MIC socket, press 
 
 ### Will it load turbo and protected tapes?
 
-It sends every pulse of a .TZX or .CDT file at its exact length, including turbo loaders and protection schemes such as Speedlock. A timing check on the dashboard shows how precisely each pulse went out. If a tape still won't load, [If a tape won't load](README.md#if-a-tape-wont-load) has the things to try.
+It sends every pulse of a .TZX or .CDT file at its exact length, including turbo loaders and protection schemes such as Speedlock. A timing check on the dashboard shows how precisely each pulse went out. If one still won't load, the manual's [troubleshooting section](README.md#if-a-tape-wont-load) has the things to try.
 
 ### Does it come with games or an SD card?
 
