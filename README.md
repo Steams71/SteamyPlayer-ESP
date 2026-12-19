@@ -1,5 +1,5 @@
 # SteamyPlayer-ESP
-The Virtual DataDeck for real 8 bit Retro systems
+**The Virtual Data Deck for Real 8-bit Systems**
 
 > 🧪 **Field testing.** The SteamyPlayer ESP is currently in field testing and is not yet on general sale. This manual describes the current test firmware, so features, screens and instructions may change before release.
 
