@@ -34,6 +34,7 @@ No. Those are great players, and the SteamyPlayer plays tape files too, but it's
 - **It loads snapshots into real hardware.** .Z80, .SNA and .SZX files load into a real 48K or 128K Spectrum and carry on where the snapshot was taken.
 - **It converts files on the player,** for example .TAP to .TZX, or a .WAV recording to a proper tape file.
 - **It shows the load as it happens,** and checks its own timing to the microsecond, so if a load fails you can tell whether the player sent it perfectly.
+- **It shows text files on its screen,** handy for reading a game's instructions or a cheat code without leaving the computer.
 - **It has a Jukebox** with its own AY, Commodore SID and Atari POKEY sound engines, playlists, screensavers with music, and Line Out to a hi-fi.
 
 ### Which computers does it work with?
