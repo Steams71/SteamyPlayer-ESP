@@ -5,6 +5,7 @@
 Back to the [manual](README.md).
 
 - [What is the SteamyPlayer?](#what-is-the-steamyplayer)
+- [What's the Jukebox?](#whats-the-jukebox)
 - [Is it a MaxDuino or TZXDuino clone?](#is-it-a-maxduino-or-tzxduino-clone)
 - [Which computers does it work with?](#which-computers-does-it-work-with)
 - [Does it work with the ZX Spectrum Next?](#does-it-work-with-the-zx-spectrum-next)
@@ -22,9 +23,23 @@ Back to the [manual](README.md).
 
 ### What is the SteamyPlayer?
 
-A solid-state replacement for the cassette deck of an 8-bit computer. Put your tape files on a microSD card, plug the player into the computer's cassette sockets, and load them just as you would from tape, at real tape speed and with exact timing.
+Two things in one box: a tape deck for real 8-bit computers, and a chiptune player of its own.
 
-It works the other way too: when the computer saves, the player records it and turns it back into a tape file on the card. While a tape loads, the colour screen shows what's happening: a VU meter, an oscilloscope, the list of blocks with a live hex dump, and a dashboard with a tape counter and a timing check.
+**The data player and recorder.** A solid-state replacement for the cassette deck of an 8-bit computer. Put your tape files on a microSD card, plug the player into the computer's cassette sockets, and load them just as you would from tape, at real tape speed and with exact timing. It works the other way too: when the computer saves, the player records it and turns it back into a tape file on the card. While a tape loads, the colour screen shows what's happening: a VU meter, an oscilloscope, the list of blocks with a live hex dump, and a dashboard with a tape counter and a timing check.
+
+**The Jukebox.** A standalone chiptune player that needs no computer at all: see [What's the Jukebox?](#whats-the-jukebox)
+
+### What's the Jukebox?
+
+The Jukebox is almost a second machine inside the SteamyPlayer: a standalone chiptune player for the music of the 8-bit era, with no computer needed. Put your favourite tunes on the card and it plays them through its speaker, so it can sit on the desk playing Rob Hubbard or the Spectrum 128 classics while you work.
+
+- **Three sound chips, each with its own engine.** AY music from the Spectrum 128, Amstrad CPC, MSX and Atari ST (.AY, .YM, .PSG), Commodore 64 SID music (.SID, including tunes with speech and samples), and Atari 8-bit POKEY music (.SAP). The player runs each tune's own original code on its own model of the chip, just as the original machine did.
+- **Albums and playlists.** Each folder plays like an album, in order, on repeat or shuffled, and you can build your own playlists on the player, mixing all three chips.
+- **Something to watch.** An equaliser or an oscilloscope of each voice as it plays, and screensavers that move in time with the music.
+- **Through your hi-fi.** With Line Out, the music also plays through an amplifier (with a simple filter lead).
+- **Exact song lengths** for SID tunes when you add the free High Voltage SID Collection's length list.
+
+No music is supplied: there are large free archives of chiptunes online, such as the High Voltage SID Collection for the C64 and the Atari SAP Music Archive. The manual's [Jukebox section](README.md#jukebox) has the details.
 
 ### Is it a MaxDuino or TZXDuino clone?
 
@@ -35,7 +50,7 @@ No. Those are great players, and the SteamyPlayer plays tape files too, but it's
 - **It converts files on the player,** for example .TAP to .TZX, or a .WAV recording to a proper tape file.
 - **It shows the load as it happens,** and checks its own timing to the microsecond, so if a load fails you can tell whether the player sent it perfectly.
 - **It shows text files on its screen,** handy for reading a game's instructions or a cheat code without leaving the computer.
-- **It has a Jukebox** with its own AY, Commodore SID and Atari POKEY sound engines, playlists, screensavers with music, and Line Out to a hi-fi.
+- **It's also a standalone chiptune player.** The [Jukebox](#whats-the-jukebox) plays AY, Commodore SID and Atari POKEY music on its own sound engines, with playlists, screensavers with music, and Line Out to a hi-fi.
 
 ### Which computers does it work with?
 
