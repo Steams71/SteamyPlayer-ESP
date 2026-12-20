@@ -26,9 +26,9 @@ Back to the [manual](README.md).
 
 Two things in one box: a tape deck for real 8-bit computers, and a chiptune player of its own.
 
-**The data player and recorder.** A solid-state replacement for the cassette deck of an 8-bit computer. Put your tape files on a microSD card, plug the player into the computer's cassette sockets, and load them just as you would from tape, at real tape speed and with exact timing. It works the other way too: when the computer saves, the player records it and turns it back into a tape file on the card. While a tape loads, the colour screen shows what's happening: a VU meter, an oscilloscope, the list of blocks with a live hex dump, and a dashboard with a tape counter and a timing check.
+**The data player and recorder.** A solid-state replacement for the cassette deck of an 8-bit computer. Put your tape files on a microSD card, plug the player into the computer's cassette sockets, and load them just as you would from tape, at real tape speed and with exact timing. It works the other way too: when the computer saves, the player records it and turns it back into a tape file on the card. While a tape loads, the colour screen shows what's happening: a VU meter, an oscilloscope, the list of blocks with a live hex dump, and a dashboard with a tape counter and a timing check. You can hear it too: the built-in **tape monitor** speaker plays the familiar tape screeches as the data goes in, with its own volume wheel.
 
-**The Jukebox.** A standalone chiptune player that needs no computer at all: see [What's the Jukebox?](#whats-the-jukebox)
+**The Jukebox.** A standalone chiptune player that needs no computer at all, playing through that same built-in speaker: see [What's the Jukebox?](#whats-the-jukebox)
 
 ### What's the Jukebox?
 
