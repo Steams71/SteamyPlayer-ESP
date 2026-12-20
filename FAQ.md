@@ -15,6 +15,7 @@ Back to the [manual](README.md).
 - [Does it come with games or an SD card?](#does-it-come-with-games-or-an-sd-card)
 - [How is it powered?](#how-is-it-powered)
 - [Do I need a computer to use it?](#do-i-need-a-computer-to-use-it)
+- [Can I do any file management on the SD card without a computer?](#can-i-do-any-file-management-on-the-sd-card-without-a-computer)
 - [Was it made with AI?](#was-it-made-with-ai)
 - [Is it open source?](#is-it-open-source)
 - [How do I get one?](#how-do-i-get-one)
@@ -90,6 +91,15 @@ From any USB port or USB phone charger through the included lead. It uses less t
 ### Do I need a computer to use it?
 
 Only to copy files onto the microSD card. Everything else is done on the player: choosing files, saving, converting, managing files and even firmware updates, which load from the card.
+
+### Can I do any file management on the SD card without a computer?
+
+Yes. **Tools › File Manager** looks after the files on the card from the player itself:
+
+- **Delete, rename, copy and move** files, and **create folders**.
+- **Convert File Type:** turn a tape file into another type, such as .TAP to .TZX, or a .WAV recording into a proper tape file. The original is kept and the new file goes in **/Saves**.
+
+A computer is still needed to put files onto the card in the first place, and to rename or delete folders. There's no recycle bin on the player, so deleting can't be undone. The manual's [File manager section](README.md#file-manager) has the details.
 
 ### Was it made with AI?
 
